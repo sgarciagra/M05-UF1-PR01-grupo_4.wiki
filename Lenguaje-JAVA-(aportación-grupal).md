@@ -49,7 +49,7 @@ Caracteríticas destacables
 ***
 
 
-**6. FRAMEWORKS****
+**6. FRAMEWORKS**
 
 Empresas/Instituciones que están detrás
 Licencias de uso

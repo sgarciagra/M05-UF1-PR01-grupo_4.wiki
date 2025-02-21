@@ -7,7 +7,7 @@ _________________________________________________________
 
 **1. HISTORIA DEL LENGUAJE**
 
-....
+Historia del lenguaje (orígenes, versiones, visión de futuro)
 
 
 
@@ -16,7 +16,7 @@ _________________________________________________________
 
 **2. CAMPO DE APLICACIÓN**
 
-....
+Campo de aplicación con ejemplos reales
 
 
 

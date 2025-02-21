@@ -26,7 +26,7 @@ Campo de aplicación con ejemplos reales
 
 **3. TIPADO DE VARIALBES / ENTORNO DE EJECUCIÓN**
 
-Tipado
+Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
 
 ***
 
@@ -41,7 +41,9 @@ Tipado
 
 **5. IDEs y FRAMEWORKS**
 
-
+Empresas/Instituciones que están detrás
+Licencias de uso
+Caracteríticas destacables
 
 
 ***

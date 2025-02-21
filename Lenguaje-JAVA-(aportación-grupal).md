@@ -26,8 +26,7 @@ Campo de aplicación con ejemplos reales
 
 **3. TIPADO DE VARIALBES / ENTORNO DE EJECUCIÓN**
 
-....
-
+Tipado
 
 ***
 

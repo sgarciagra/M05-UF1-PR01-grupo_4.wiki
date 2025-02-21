@@ -24,7 +24,7 @@ Campo de aplicación con ejemplos reales
 
 
 
-**3. TIPADO DE VARIALBES / ENTORNO DE EJECUCIÓN**
+**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
 
 Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
 

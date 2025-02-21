@@ -40,6 +40,7 @@ Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/in
 ***
 
 **5. IDEs**
+
 Empresas/Instituciones que están detrás
 Licencias de uso
 Caracteríticas destacables
@@ -48,7 +49,7 @@ Caracteríticas destacables
 ***
 
 
-**6.FRAMEWORKS****
+**6. FRAMEWORKS****
 
 Empresas/Instituciones que están detrás
 Licencias de uso

@@ -43,18 +43,22 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 **2. CAMPO DE APLICACIÓN**
 
 **Campo de aplicación**
-que se ejecuta en la máquina virtual de erlang, esto hace que las aplicaciones escritas en Elixir cuenten con algunas características que las hacen ideales para ambientes de alto tráfico, la Erlang VM permite ejecutar sistemas:
-
-Concurrentes
-Con baja latencia
-Escalables
-Distribuidos
-Tolerantes a fallas
-Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede ejecutar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
 
 Elixir fue concebido como un lenguaje cuyo valor primordial es el manejo de datos de información a gran escala. Por esta razón, dentro de sus funciones o bien, su propósito, es crear programas o aplicaciones que puedan albergar grandes cantidades de información en un mismo punto. Todo esto, con la característica fundamental de que no sea un desarrollo demasiado complejo.
 
-Además, permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+Las aplicaciones escritas en Elixir cuentan con algunas características que las hacen ideales para ambientes de alto tráfico, la Erlang VM permite ejecutar sistemas:
+
+* Concurrentes
+* Con baja latencia
+* Escalables
+* Distribuidos
+* Tolerantes a fallas
+
+Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede ejecutar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
+
+
+Permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+
 
 **Ejemplos reales**
 

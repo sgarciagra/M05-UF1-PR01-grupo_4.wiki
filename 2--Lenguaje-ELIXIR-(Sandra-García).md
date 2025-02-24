@@ -21,16 +21,23 @@ __________________________________________________
 
 **2. CAMPO DE APLICACIÓN**
 
-Campo de aplicación con ejemplos reales
+**Campo de aplicación**
+
+
+**Ejemplos reales**
 
 
 
 ***
 
 
-**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN **
+**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
 
-Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
+**Tipado de las variables**
+
+**Paradigmas en los que enmarca**
+
+**Ejecución: compilado/interpretado/híbrido**
 
 
 ***
@@ -43,17 +50,21 @@ Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/in
 ***
 
 
-**5. IDEs **
+**5. IDEs**
 
-Empresas/Instituciones que están detrás Licencias de uso Caracteríticas destacables
+**Empresas/Instituciones que están detrás Licencias de us**o 
+
+**Características destacables**
 
 
 ***
 
 
-6. FRAMEWORKS 
+**6. FRAMEWORKS**
 
-Empresas/Instituciones que están detrás Licencias de uso Características destacables
+**Empresas/Instituciones que están detrás Licencias de us**o 
+
+**Características destacables**
 
 
 ***

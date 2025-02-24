@@ -10,12 +10,27 @@ __________________________________________________
 
 Es un lenguaje de programación funcional creado por José Valim (Universidad de Sao Paulo) en 2011, en el contexto de un proyecto de la empresa de consultoría de software ___Plataformatec___, por el que se buscaba la máxima eficiencia de la máquina virtual **Erlang** pero con una menor complejidad en el aprendizaje de su lenguaje madre (Erlang).
 
-Es decir, Elixir se ejecuta por encima de la máquina virtual Erlang (BEAM), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de 1980 por Ericsson, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia para construir sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
+Es decir, **Elixir **se ejecuta por encima de la máquina virtual Erlang (BEAM), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de 1980 por Ericsson, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia para construir sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
 
 
 **Versiones**
 
-..
+Última versión estable con soporte: 1.16.0 | 22 Dic 2023
+
+Versiones anteriores con soporte:
+1.15 | 19 Jun 2023
+1.14 | 01 Sep 2022
+
+Versiones anteriores sin soporte:
+1.13 | 03 Dec 2021
+
+Última versión en pruebas:
+1.5.0-rc.2 | 20 Jul 2017
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 **Visión de futuro**

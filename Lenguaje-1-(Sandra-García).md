@@ -1,3 +1,3 @@
 Autor: Sandra García Grancha
 
-Lenguaje escogido: ELIXIR
+Lenguaje escogido: **Elixir**

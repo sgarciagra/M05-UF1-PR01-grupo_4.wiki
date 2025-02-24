@@ -15,15 +15,15 @@ Es decir, **Elixir **se ejecuta por encima de la máquina virtual Erlang (BEAM),
 
 **Versiones**
 
-Última versión estable con soporte: 1.16.0 | 22 Dic 2023
+* Última versión estable con soporte: 1.16.0 | 22 Dic 2023
 
-Versiones anteriores con soporte:
-1.15 | 19 Jun 2023
+* Versiones anteriores con soporte:
+1.15 | 19 Jun 2023 y 
 1.14 | 01 Sep 2022
 
-Versiones anteriores sin soporte:
+* Versiones anteriores sin soporte:
 1.13 | 03 Dec 2021
-Última versión en pruebas:
+* Última versión en pruebas:
 1.5.0-rc.2 | 20 Jul 2017
 
 
@@ -47,7 +47,13 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 
 **Ejemplos reales**
 
+* WhatsApp, teniendo 2 mil millones de usuarios solo necesitaban un equipo de 50 ingenieros de desarrollo y operaciones.
 
+* Bleacher Report, un sitio web de deportes, migraron a Elixir y bajaron la cantidad de servidores de 150 a 5.
+
+* Discord, es una aplicación de VoIP (para gamers) que permite comunicar via voz, texto y videos, 56 millones de usuarios.
+
+* Elixir puede utilizarse como lenguaje de desarrollo web en el backend. Si queremos desarrollar páginas web con Elixir podemos hacer uso del framework Phoenix.
 
 ***
 

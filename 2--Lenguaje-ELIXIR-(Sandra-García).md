@@ -78,15 +78,16 @@ Permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, c
 **3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
 
 **Tipado de las variables**
-lixir es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador José Valim de Brasil tomo la sintaxis del código ruby.
+
+**Elixir **es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador José Valim tomó la sintaxis del código Ruby.
 
 Tiene su propio manejador de paquetes llamado [Hex](https://hex.pm/) en el que se puede encontrar librerías publicadas por la comunidad para facilitar el desarrollo de los sistemas.
 
 Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
 
 **Paradigmas en los que enmarca**
-Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejaremos a un lado el tema de objetos y nos concentraremos principalmente en funciones y módulos.
 
+Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejaremos a un lado el tema de objetos y nos concentraremos principalmente en funciones y módulos.
 
 
 **Ejecución: compilado/interpretado/híbrido**

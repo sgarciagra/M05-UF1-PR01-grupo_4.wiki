@@ -16,21 +16,13 @@ Es decir, **Elixir **se ejecuta por encima de la máquina virtual Erlang (BEAM),
 **Versiones**
 
 Última versión estable con soporte: 1.16.0 | 22 Dic 2023
-
 Versiones anteriores con soporte:
 1.15 | 19 Jun 2023
 1.14 | 01 Sep 2022
-
 Versiones anteriores sin soporte:
 1.13 | 03 Dec 2021
-
 Última versión en pruebas:
 1.5.0-rc.2 | 20 Jul 2017
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 
 **Visión de futuro**

@@ -52,6 +52,10 @@ Distribuidos
 Tolerantes a fallas
 Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede ejecutar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
 
+Elixir fue concebido como un lenguaje cuyo valor primordial es el manejo de datos de información a gran escala. Por esta razón, dentro de sus funciones o bien, su propósito, es crear programas o aplicaciones que puedan albergar grandes cantidades de información en un mismo punto. Todo esto, con la característica fundamental de que no sea un desarrollo demasiado complejo.
+
+Además, permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+
 **Ejemplos reales**
 
 * WhatsApp, teniendo 2 mil millones de usuarios solo necesitaban un equipo de 50 ingenieros de desarrollo y operaciones.
@@ -59,6 +63,8 @@ Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema op
 * Bleacher Report, un sitio web de deportes, migraron a Elixir y bajaron la cantidad de servidores de 150 a 5.
 
 * Discord, es una aplicación de VoIP (para gamers) que permite comunicar via voz, texto y videos, 56 millones de usuarios.
+
+* Otro ejemplo es Pinterest, la plataforma ideal para los artistas, donde podrás encontrar toda clase de proyecto artístico, desde imágenes, manualidades, y mucho más
 
 * Elixir puede utilizarse como lenguaje de desarrollo web en el backend. Si queremos desarrollar páginas web con Elixir podemos hacer uso del framework Phoenix.
 

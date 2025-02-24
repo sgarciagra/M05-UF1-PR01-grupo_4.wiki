@@ -7,15 +7,22 @@ __________________________________________________
 **1. HISTORIA DEL LENGUAJE**
 
 **Orígenes**
+
 Es un lenguaje de programación funcional creado por José Valim (Universidad de Sao Paulo) en 2011, en el contexto de un proyecto de la empresa de consultoría de software ___Plataformatec___, por el que se buscaba la máxima eficiencia de la máquina virtual **Erlang** pero con una menor complejidad en el aprendizaje de su lenguaje madre (Erlang).
-Es decir, Elixir se ejecuta por encima de la máquina virtual Erlang (BEAM), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de 1980 por Ericsson, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlan demostró su eficacia para construir sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
+
+Es decir, Elixir se ejecuta por encima de la máquina virtual Erlang (BEAM), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de 1980 por Ericsson, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia para construir sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
+
 
 **Versiones**
 
+..
+
 
 **Visión de futuro**
+
 Todo nace del lenguaje de programación Erlang, que, gracias a sus funciones prácticas que permiten el desarrollo de actividades al mismo tiempo, se crea Elixir como una alternativa que alcanza ese mismo nivel pero siendo mucho más fácil de aprender.
 Si, Erlang es el responsable de que podamos realizar multitareas, como, por ejemplo, mantener un servicio de telefonía y señal al mismo tiempo que el celular actualiza software. Otro ejemplo, es el hecho de que WhatsApp mantenga interconexión entre millones de usuarios sin colapsar; todo es gracias a servidores con Erlang.
+
 Ahora, ¿cuál es la desventaja? Que la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir llegó para ocupar su lugar, aportando lo mejor de este lenguaje con una curva de aprendizaje mucho más sencilla e intuitiva.
 Así, llega a nosotros un lenguaje que permite el desarrollo de proyectos a gran escala, con un alto manejo de información y datos, sin necesidad de comprender un código tan complejo. Y por eso se considera uno de los lenguajes con mayor potencial a futuro.
 

@@ -43,7 +43,14 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 **2. CAMPO DE APLICACIÓN**
 
 **Campo de aplicación**
+que se ejecuta en la máquina virtual de erlang, esto hace que las aplicaciones escritas en Elixir cuenten con algunas características que las hacen ideales para ambientes de alto tráfico, la Erlang VM permite ejecutar sistemas:
 
+Concurrentes
+Con baja latencia
+Escalables
+Distribuidos
+Tolerantes a fallas
+Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede ejecutar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
 
 **Ejemplos reales**
 
@@ -61,8 +68,16 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 **3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
 
 **Tipado de las variables**
+lixir es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador José Valim de Brasil tomo la sintaxis del código ruby.
+
+Tiene su propio manejador de paquetes llamado [Hex](https://hex.pm/) en el que se puede encontrar librerías publicadas por la comunidad para facilitar el desarrollo de los sistemas.
+
+Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
 
 **Paradigmas en los que enmarca**
+Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejaremos a un lado el tema de objetos y nos concentraremos principalmente en funciones y módulos.
+
+
 
 **Ejecución: compilado/interpretado/híbrido**
 
@@ -95,3 +110,4 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 
 
 ***
+

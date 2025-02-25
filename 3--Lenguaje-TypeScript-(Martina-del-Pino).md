@@ -104,6 +104,10 @@ Admite tanto el paradigma orientado a objetos (imperativo) como el paradigma fun
 
 Es un lenguaje compilado pero de una manera diferente a lenguajes como C++ o Java. TypeScript usa un compilador (tsc) que convierte su código en JavaScript estándar para que pueda ejecutarse en cualquier navegador o entorno que soporte JavaScript
 
+### Cómo funciona la compilación en TypeScript?
+1. Escribes código TypeScript (.ts).
+2. El compilador (tsc) lo convierte en JavaScript (.js).
+3. El JavaScript generado se ejecuta en el navegador o en Node.js.
 
 # IDEs 
 

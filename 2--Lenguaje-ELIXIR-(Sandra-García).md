@@ -99,13 +99,13 @@ Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya fina
 El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permitidas cosas que sí están permitidas en lenguajes con un tipado más débil, como JavaScript. Por ejemplo, la operación 1 + "1" es perfectamente válida en JavaScript, pero provoca un error de ejecución en Elixir.
 
 
-*** Tipado dinámico:** No se declara el tipo explícitamente, se asigna en tiempo de ejecución.
+* **Tipado dinámico:** No se declara el tipo explícitamente, se asigna en tiempo de ejecución.
 
-*** Tipado fuerte:** No hay conversiones implícitas entre tipos incompatibles.
+* **Tipado fuerte:** No hay conversiones implícitas entre tipos incompatibles.
 
-*** Inferencia de tipos:** Elixir detecta automáticamente el tipo de las variables.
+* **Inferencia de tipos:** Elixir detecta automáticamente el tipo de las variables.
 
-*** Patrones de asignación:** Se usa = para hacer matching de estructuras de datos.
+* **Patrones de asignación:** Se usa = para hacer matching de estructuras de datos.
 
 
 
@@ -184,7 +184,8 @@ Ejemplo:
 Todo el código en Elixir, se organiza en módulos con defmodule y dentro de esos módulos se declaran las funciones que compondrán nuestra aplicación. 
 Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o privadas defp y solo accesibles si son llamadas desde dentro del mismo módulo. Las funciones en Elixir se distinguen por su nombre y número de parámetros (arity). La función get_message del ejemplo es descrita por el compilador de Elixir como get_message/1. Si tuviéramos otra función con el mismo nombre, pero que recibiera dos parámetros sería get_message/2.
 
-este código en Elixir define un módulo llamado GenbetaDev.Syntax.Example1. Aquí tienes una descripción de lo que hace cada parte:
+
+Este código en Elixir define un módulo llamado GenbetaDev.Syntax.Example1:
 
 
 * **defmodule GenbetaDev.Syntax.Example1 do**: Define un módulo llamado GenbetaDev.Syntax.Example1. Todos los métodos o funciones dentro de este módulo pertenecerán a él.

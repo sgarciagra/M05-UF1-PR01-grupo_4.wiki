@@ -87,16 +87,22 @@ Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-
 ## **5. IDEs** 
 | Desarrolla: **Sandra García**
 
-📌 <strong data-start="217" data-end="235">Resumen rápido</strong></h3>
+📌 <strong data-start="217" data-end="235">Resumen IDEs</strong></h3>
 
 
+![IDEs JAVA](https://github.com/user-attachments/assets/4a13a92b-9e2e-4cf0-a505-4dfe416d3e35)
 
 
 ✅ ¿Cuál elegir?
+
 Para desarrollo profesional: IntelliJ IDEA (Ultimate)
+
 Para código abierto y empresas: Eclipse
+
 Para proyectos educativos y livianos: NetBeans
+
 Para desarrollo rápido y ligero: VS Code
+
 
 
 ***
@@ -105,13 +111,21 @@ Para desarrollo rápido y ligero: VS Code
 ## **6. FRAMEWORKS** 
 | Desarrolla: **Sandra García**
 
+📌 <strong data-start="217" data-end="235">Resumen Frameworks</strong></h3>
+
+![Frameworks JAVA](https://github.com/user-attachments/assets/215de694-8c1d-4065-9cea-cd58f1a284d5)
 
 
 ✅ ¿Cuál elegir?
+
 Para microservicios: Spring Boot, Quarkus, Micronaut
+
 Para aplicaciones empresariales: Jakarta EE, Hibernate
+
 Para desarrollo web rápido: Play Framework, JHipster
+
 Para aplicaciones asincrónicas: Vert.x
+
 
 ***
 

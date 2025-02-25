@@ -108,6 +108,8 @@ Se puede reasignar una variable con un valor de un tipo diferente.
 
 Ejemplo:
 
+x = 10        # x es un número entero
+x = "Hola"    # Ahora x es una cadena de texto
 
 En este caso, x primero es un número (integer), pero luego se le asigna un string, sin necesidad de especificar tipos.
 
@@ -119,12 +121,11 @@ Por ejemplo, no puedes sumar un número y un string directamente:
 
 Ejemplo incorrecto:
 
-
-
+IO.puts(10 + "5")   # Error: no se puede sumar un número y un string
 
 Forma correcta (conversión explícita):
 
-
+IO.puts(10 + String.to_integer("5"))  # Salida: 15
 
 
 > **3. Principales Tipos de Datos en Elixir**
@@ -132,22 +133,27 @@ Forma correcta (conversión explícita):
 Elixir ofrece varios tipos de datos, incluyendo:
 
 Números:
-* * integer (enteros): 1, -42, 1000
-* * float (decimales): 3.14, -0.25
-* * Booleanos: true, false
-* * Átomos: :ok, :error, :elixir
-* * Cadenas (Strings): "Hola mundo"
-* * Listas: [1, 2, 3, 4]
-* * Tuplas: {:ok, "Mensaje"}
-* * Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
-* * Funciones anónimas: fn x -> x * 2 end
+*  integer (enteros): 1, -42, 1000
+*  float (decimales): 3.14, -0.25
+*  Booleanos: true, false
+*  Átomos: :ok, :error, :elixir
+*  Cadenas (Strings): "Hola mundo"
+*  Listas: [1, 2, 3, 4]
+*  Tuplas: {:ok, "Mensaje"}
+*  Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
+*  Funciones anónimas: fn x -> x * 2 end
 
 > **4. Inferencia de Tipo**
+
 Elixir infiere automáticamente el tipo de los valores asignados a las variables.
 Puedes verificar el tipo con la función is_*.
 
 Ejemplo:
 
+IO.puts is_integer(10)      # true
+IO.puts is_float(3.14)      # true
+IO.puts is_atom(:ok)        # true
+IO.puts is_list([1, 2, 3])  # true
 
 
 

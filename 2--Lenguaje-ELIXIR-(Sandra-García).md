@@ -72,7 +72,7 @@ Las aplicaciones escritas en Elixir cuentan con algunas características que las
 
 La máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede realizar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
 
-Permite a los desarrolladores, por ejemplo, poder crear  un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+
 
 
 **Ejemplos reales**

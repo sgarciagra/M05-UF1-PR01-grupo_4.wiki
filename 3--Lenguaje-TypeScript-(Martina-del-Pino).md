@@ -115,6 +115,9 @@ Empresas/Instituciones que están detrás Licencias de uso Características dest
 
 # FRAMEWORKS 
 
+
+Un framework es un conjunto de herramientas y bibliotecas que proporciona una estructura básica para desarrollar aplicaciones de manera más rápida y eficiente, ayudando a organizar el código y facilitando tareas comunes.
+
 Los 10 frameworks más populares que se pueden usar con TypeScript:
 
 1. Angular: Framework completo para el desarrollo de aplicaciones web de una sola página (SPA) basado en TypeScript. Es muy popular en grandes proyectos y empresas.

@@ -22,13 +22,13 @@ Las principales características del lenguaje de programación Elixir son:
 
 -Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
 
--Es un lenguaje **distribuido**(Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+-Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
 
--Es un lenguaje **concurrente**(no requiere de un orden para su ejecución).
+-Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
 
--Es un lenguaje **resiliente**(gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+-Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
 
--Es un lenguaje **rápido**al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+-Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
 
 -Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
 

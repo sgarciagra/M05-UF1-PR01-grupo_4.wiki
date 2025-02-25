@@ -10,7 +10,7 @@ Antes de TypeScript, JavaScript carecía de un sistema de tipos robusto, lo que 
 
 A diferencia de otros lenguajes que compilan a JavaScript, TypeScript no busca reemplazarlo, sino extenderlo. Todo código JavaScript válido también es código TypeScript válido. Esto permite que los desarrolladores adopten TypeScript de manera progresiva sin necesidad de reescribir grandes partes de su código.
 
-#### Evolución y versiones destacadas
+### Evolución y versiones destacadas
 Desde su lanzamiento, TypeScript ha tenido múltiples actualizaciones que han mejorado su rendimiento, compatibilidad y herramientas para los desarrolladores. 
 
 ### Algunas versiones importantes son:

@@ -364,5 +364,15 @@ Para la parte web, Chris McCord creó un framework web para aplicaciones que req
 
 
 
+¿Cuál elegir?
+
+✅ Para desarrollo web: Phoenix
+✅ Para IoT y hardware: Nerves
+✅ Para Big Data y streaming: Broadway
+✅ Para APIs rápidas: Ash
+✅ Para gráficos y UI: Scenic
+✅ Para inteligencia artificial: Axon
+
+
 ***
 

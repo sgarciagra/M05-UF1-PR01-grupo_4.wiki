@@ -45,7 +45,11 @@ Las principales características del lenguaje de programación Elixir son:
 Todo nace del lenguaje de programación Erlang, que, gracias a sus funciones prácticas que permiten el desarrollo de actividades al mismo tiempo, se crea Elixir como una alternativa que alcanza ese mismo nivel, pero siendo mucho más fácil de aprender.
 Erlang es el responsable de que podamos realizar multitareas, como, por ejemplo, mantener un servicio de telefonía y señal al mismo tiempo que el teléfono móvil actualiza software. Otro ejemplo es el hecho de que WhatsApp mantenga interconexión entre millones de usuarios sin colapsar. Todo es gracias a servidores con Erlang.
 
-Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir llegó para ocupar su lugar, aportando lo mejor de este lenguaje con una curva de aprendizaje mucho más sencilla e intuitiva. Así pues, es un lenguaje que permite el desarrollo de proyectos a gran escala, con un alto manejo de información y datos, sin necesidad de comprender un código tan complejo. Y por eso se considera uno de los lenguajes con mayor potencial a futuro.
+Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir llegó para ocupar su lugar, aportando lo mejor de este lenguaje con una curva de aprendizaje mucho más sencilla e intuitiva. 
+La concurrencia obtenida por Erlang no es fácil de emular por otro lenguaje. Y se convierte en algo de suma importancia cuando tienes que proveer simultáneamente a millones de usuarios.
+
+Se dice que, con el crecimiento de usuarios en internet, el futuro es funcional, y Elixir es un lenguaje que facilita la transición a este paradigma a todo tipo de programadores.
+Por lo tanto, se trata un lenguaje que permite el desarrollo de proyectos a gran escala, con un alto manejo de información y datos, sin necesidad de comprender un código muy complejo. Y por eso se considera uno de los lenguajes con mayor potencial a futuro.
 
 
 ***
@@ -94,10 +98,15 @@ Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya fina
 
 El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permitidas cosas que sí están permitidas en lenguajes con un tipado más débil, como JavaScript. Por ejemplo, la operación 1 + "1" es perfectamente válida en JavaScript, pero provoca un error de ejecución en Elixir.
 
-*** Tipado dinámico: No se declara el tipo explícitamente, se asigna en tiempo de ejecución.**
-*** Tipado fuerte: No hay conversiones implícitas entre tipos incompatibles.**
-*** Inferencia de tipos: Elixir detecta automáticamente el tipo de las variables.**
-*** Patrones de asignación: Se usa = para hacer matching de estructuras de datos.**
+
+*** Tipado dinámico:** No se declara el tipo explícitamente, se asigna en tiempo de ejecución.
+
+*** Tipado fuerte:** No hay conversiones implícitas entre tipos incompatibles.
+
+*** Inferencia de tipos:** Elixir detecta automáticamente el tipo de las variables.
+
+*** Patrones de asignación:** Se usa = para hacer matching de estructuras de datos.
+
 
 
 > **1. Tipado Dinámico**
@@ -178,7 +187,7 @@ Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o p
 este código en Elixir define un módulo llamado GenbetaDev.Syntax.Example1. Aquí tienes una descripción de lo que hace cada parte:
 
 
-*** defmodule GenbetaDev.Syntax.Example1 do**: Define un módulo llamado GenbetaDev.Syntax.Example1. Todos los métodos o funciones dentro de este módulo pertenecerán a él.
+* **defmodule GenbetaDev.Syntax.Example1 do**: Define un módulo llamado GenbetaDev.Syntax.Example1. Todos los métodos o funciones dentro de este módulo pertenecerán a él.
 
 * **Función print(option):** Esta función toma un argumento llamado option.
 option |> get_message |> IO.puts: Aquí, option se pasa como argumento a la función get_message, que devuelve un mensaje basado en el valor de option. Luego, el resultado se imprime en la consola usando IO.puts.

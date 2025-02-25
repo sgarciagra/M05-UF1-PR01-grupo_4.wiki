@@ -110,7 +110,54 @@ Es un lenguaje compilado pero de una manera diferente a lenguajes como C++ o Jav
 
 # IDEs 
 
-Empresas/Instituciones que están detrás Licencias de uso Características destacables
+Los IDEs (Entornos de Desarrollo Integrados) son herramientas de software que facilitan el desarrollo al integrar funcionalidades como edición de código, depuración, pruebas y despliegue en una sola interfaz gráfica. Están diseñados para mejorar la productividad de los desarrolladores, proporcionando un flujo de trabajo más ágil y una gestión eficiente del código.
+
+## 1. Visual Studio Code
+Visual Studio Code (VS Code) es uno de los IDEs más populares y utilizados en el mundo del desarrollo web, especialmente con TypeScript.
+Plataformas: Windows, Linux, macOS.
+Desarrollado por: Microsoft.
+
+### Ventajas de VS Code:
+* Compatible con casi cualquier plataforma.
+* Excelente rendimiento.
+* Gran comunidad de usuarios con extensiones y configuraciones personalizables.
+* Código abierto y gratuito.
+* Amplio soporte para TypeScript y otras tecnologías web.
+
+### Desventajas de VS Code:
+* No permite desacoplar pestañas y moverlas a nuevas ventanas.
+* El uso de extensiones puede afectar el rendimiento del IDE, especialmente en proyectos grandes.
+
+## 2. WebStorm
+WebStorm es un IDE potente, desarrollado por JetBrains, que se especializa en tecnologías web como JavaScript, TypeScript, HTML y CSS.
+Plataformas: Windows, macOS, Linux.
+Desarrollado por: JetBrains.
+
+### Ventajas de WebStorm:
+* Funcionalidades integradas (como depuración, pruebas y autocompletado) listas para usar, sin necesidad de extensiones adicionales.
+* Gran rendimiento y confiabilidad.
+* Permite arrastrar y soltar pestañas para crear ventanas nuevas.
+* Soporta TypeScript de manera nativa mediante el servicio de lenguaje TypeScript, proporcionando verificación en tiempo real.
+
+### Desventajas de WebStorm:
+Precio: Es un producto de pago (aunque ofrece prueba gratuita).
+Curva de aprendizaje algo pronunciada para nuevos usuarios.
+Requiere más recursos del sistema en comparación con otros IDEs.
+
+## 3. Atom
+Atom es un editor de texto gratuito y de código abierto que fue desarrollado por GitHub. Aunque ha sido muy popular, el proyecto ha sido descontinuado.
+Plataformas: Windows, macOS, Linux.
+Desarrollado por: GitHub.
+
+### Ventajas de Atom:
+* Código abierto y gratuito.
+* Alta personalización con extensiones y complementos.
+* Amplia base de usuarios y buena documentación.
+
+### Desventajas de Atom:
+* Desempeño: El uso de extensiones puede afectar significativamente el rendimiento.
+* Requiere personalizaciones extensas para adaptarse a un flujo de trabajo más avanzado.
+* Descontinuado: GitHub ha dejado de mantener el proyecto, lo que significa que no recibirá más actualizaciones ni soporte.
 
 # FRAMEWORKS 
 

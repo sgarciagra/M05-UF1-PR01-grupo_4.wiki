@@ -362,6 +362,73 @@ Ideal para: Usuarios avanzados de Vim.
 
 Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/). Es el framwork más popular y, para quien quiera iniciarse en Elixir, es el más adecuado, pues tiene más documentación y soporte.
 
+🔹 1. Phoenix 🚀 (El más popular)
+Empresa: Comunidad Open Source (Mantenido por DockYard y Chris McCord)
+Licencia: MIT (100% Open Source)
+Características:
+✔ Framework rápido y escalable basado en Ecto y Plug.
+✔ Soporta WebSockets y LiveView para aplicaciones en tiempo real.
+✔ Manejo eficiente de miles de conexiones simultáneas con pocos recursos.
+✔ Inspirado en Ruby on Rails, pero con mejor rendimiento.
+Ideal para:
+✅ Aplicaciones web modernas y escalables.
+✅ Sitios en tiempo real como chats, dashboards, redes sociales.
+✅ API REST y GraphQL con Absinthe.
+✅ Alternativa más rápida y concurrente a Rails o Django.
+🔹 2. Nerves 🤖 (Para IoT y hardware)
+Empresa: Comunidad Open Source (Apoyado por DockYard y la Fundación Nerves)
+Licencia: Apache 2.0
+Características:
+✔ Framework para programar dispositivos embebidos (IoT) con Elixir.
+✔ Uso eficiente de memoria y energía.
+✔ Compatible con Raspberry Pi, BeagleBone, ESP32 y más.
+✔ Sistema de archivos solo lectura, ideal para dispositivos industriales.
+Ideal para:
+✅ Proyectos de Internet de las Cosas (IoT).
+✅ Desarrollo de robots y sistemas embebidos.
+✅ Empresas que buscan una alternativa a C/C++ en hardware.
+🔹 3. Broadway 📦 (Procesamiento de datos en tiempo real)
+Empresa: Mantenido por Plataformatec (ahora parte de Nubank)
+Licencia: Apache 2.0
+Características:
+✔ Optimizado para procesamiento de datos en streaming.
+✔ Integración con Kafka, RabbitMQ, SQS y Google Pub/Sub.
+✔ Manejo de altas tasas de mensajes con concurrencia nativa.
+Ideal para:
+✅ Empresas que manejan grandes volúmenes de datos en tiempo real.
+✅ Procesos de ETL, logs y sistemas de mensajería.
+✅ Alternativa a Apache Flink o Spark Streaming.
+🔹 4. Ash Framework 🔥 (Para desarrollo rápido de APIs y sistemas empresariales)
+Empresa: Comunidad Open Source
+Licencia: Apache 2.0
+Características:
+✔ Generación automática de APIs y CRUD.
+✔ Integración con Ecto y Phoenix.
+✔ Soporte para GraphQL y JSON API.
+Ideal para:
+✅ Empresas que necesitan generar APIs rápidamente.
+✅ Proyectos con mucha lógica de datos.
+✅ Alternativa a Django REST Framework o Ruby Grape.
+🔹 5. Scenic 🖥 (Para interfaces gráficas en Elixir)
+Empresa: Comunidad Open Source
+Licencia: Apache 2.0
+Características:
+✔ Framework para crear interfaces gráficas en Elixir sin necesidad de HTML/CSS.
+✔ Usa OpenGL para gráficos en 2D/3D.
+✔ Optimizado para dispositivos táctiles e interfaces embebidas.
+Ideal para:
+✅ Aplicaciones gráficas en sistemas embebidos e industriales.
+✅ Sistemas con pantallas táctiles y dashboards gráficos.
+🔹 6. Axon 🧠 (Machine Learning en Elixir)
+Empresa: Comunidad Open Source (Creado por Sean Moriarity)
+Licencia: Apache 2.0
+Características:
+✔ Alternativa a TensorFlow/PyTorch en Elixir.
+✔ Basado en Nx (Numerical Elixir) para cálculos optimizados en CPU/GPU.
+✔ Soporta redes neuronales y modelos de Deep Learning.
+Ideal para:
+✅ Investigadores de Machine Learning en Elixir.
+✅ Aplicaciones que necesitan procesamiento numérico eficiente.
 
 
 ¿Cuál elegir?

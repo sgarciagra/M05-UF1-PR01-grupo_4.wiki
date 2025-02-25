@@ -76,6 +76,10 @@ El estado de un objeto se almacena en campos ( variables ), mientras que su comp
 En Java, el entorno de ejecución es de tipo interpretado y se basa en la Java Virtual Machine (JVM). El código fuente escrito en Java se compila primero en bytecode, un formato intermedio independiente de la plataforma. Luego, la JVM interpreta y ejecuta este bytecode en tiempo de ejecución, lo que permite que las aplicaciones Java son portables y puedan ejecutarse en diferentes sistemas operativos sin necesidad de recopilación.
 Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-In-Time (JIT), que traduce partes del bytecode a código máquina nativo en tiempo de ejecución, optimizando la ejecución del programa.
 
+
+***
+
+
 ## **4. CURIOSIDADES** 
 | Desarrolla: **Martina del Pino**
 
@@ -95,13 +99,13 @@ Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-
 
 ✅ ¿Cuál elegir?
 
-Para desarrollo profesional: IntelliJ IDEA (Ultimate)
+* Para desarrollo profesional: IntelliJ IDEA (Ultimate)
 
-Para código abierto y empresas: Eclipse
+* Para código abierto y empresas: Eclipse
 
-Para proyectos educativos y livianos: NetBeans
+* Para proyectos educativos y livianos: NetBeans
 
-Para desarrollo rápido y ligero: VS Code
+* Para desarrollo rápido y ligero: VS Code
 
 
 
@@ -118,13 +122,13 @@ Para desarrollo rápido y ligero: VS Code
 
 ✅ ¿Cuál elegir?
 
-Para microservicios: Spring Boot, Quarkus, Micronaut
+* Para microservicios: Spring Boot, Quarkus, Micronaut
 
-Para aplicaciones empresariales: Jakarta EE, Hibernate
+* Para aplicaciones empresariales: Jakarta EE, Hibernate
 
-Para desarrollo web rápido: Play Framework, JHipster
+* Para desarrollo web rápido: Play Framework, JHipster
 
-Para aplicaciones asincrónicas: Vert.x
+* Para aplicaciones asincrónicas: Vert.x
 
 
 ***

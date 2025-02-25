@@ -256,6 +256,79 @@ Existen meetups, conferencias y recursos para aprender Elixir rápidamente.
 
 **Características destacables**
 
+**🔹 1. VS Code (Visual Studio Code) ✅ Recomendado **
+
+Extensión: [ElixirLS (Elixir Language Server)](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls)
+
+Características:
+
+✔ Autocompletado
+✔ Depuración
+✔ Formateo automático
+✔ Diagnósticos y sugerencias
+✔ Soporte para Phoenix
+
+Ideal para: Programadores de Elixir de todos los niveles.
+
+**🔹 2. IntelliJ IDEA con el plugin de Elixir**
+
+Requiere: Instalar el [plugin de Elixir](https://plugins.jetbrains.com/plugin/7522-elixir).
+
+Características:
+
+✔ Resaltado de sintaxis
+✔ Soporte para Phoenix
+✔ Autocompletado avanzado
+✔ Inspección de código
+
+Ideal para: Desarrolladores que ya usan IntelliJ para otros lenguajes como Java o Kotlin.
+
+**🔹 3. Sublime Text**
+
+Extensión: ElixirSublime
+
+Características:
+
+✔ Resaltado de sintaxis
+✔ Soporte básico para código Elixir
+
+Ideal para: Quienes prefieren un editor ligero y rápido.
+
+**🔹 4. Emacs con [Alchemist](https://github.com/tonini/alchemist.el)**
+
+Paquete: Alchemist
+
+Características:
+
+✔ Herramientas avanzadas para Elixir
+✔ Integración con Mix y IEx
+✔ Inspección de código
+
+Ideal para: Desarrolladores avanzados que ya usan Emacs.
+
+🔹 5. Vim / Neovim
+
+Plugins recomendados:
+
+[elixir.nvim](https://github.com/mhanberg/elixir.nvim)
+[vim-elixir](https://github.com/elixir-editors/vim-elixir)
+
+Características:
+
+✔ Resaltado de sintaxis
+✔ Soporte para Mix e IEx
+
+Ideal para: Usuarios avanzados de Vim.
+
+Conclusión: ¿Cuál elegir?
+
+✅ Si buscas facilidad y productividad → VS Code con ElixirLS
+✅ Si ya usas IntelliJ → IntelliJ con el plugin de Elixir
+✅ Si prefieres ligereza → Sublime Text
+✅ Si eres fan de Emacs → Emacs con Alchemist
+✅ Si amas Vim/Neovim → vim-elixir
+
+**Para la mayoría de los casos, VS Code + ElixirLS es la mejor opción. 🚀**
 
 ***
 

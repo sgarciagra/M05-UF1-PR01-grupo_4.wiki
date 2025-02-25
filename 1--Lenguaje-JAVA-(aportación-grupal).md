@@ -49,6 +49,7 @@ ej : int edad = 25; double precio = 99.99; boolean esMayor = true; String nombre
 
 ## Tipos de Variables en Java 
 Las variables en Java se clasifican en tres tipos principales:
+
 **Variables locales:**
 1. Se declaran dentro de un método.
 2. Solo pueden usarse dentro de ese mismo método.

@@ -12,6 +12,18 @@ Es un lenguaje de programación funcional creado por **José Valim (Universidad 
 
 Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%C3%B3n)) se ejecuta por encima de la máquina virtual [Erlang](https://www.erlang.org/blog/a-brief-beam-primer/), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de **1980 por Ericsson**, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia en la construcción de sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
 
+Las principales características del lenguaje de programación Elixir son:
+
+-Está basado en los lenguajes de programación Erlang y Ruby.
+-Su sintaxis es fácil de entender.
+-Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
+-Es un lenguaje funcional (sus funciones son puras y los valores inmutables).
+-Es un lenguaje distribuido (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+-Es un lenguaje concurrente (no requiere de un orden para su ejecución).
+-Es un lenguaje resiliente (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+-Es un lenguaje rápido al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+-Trabaja con tipado dinámico (no hay que declarar y mantener los tipos de variables para cada operación).
+
 
 **Versiones**
 
@@ -33,8 +45,7 @@ Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%
 Todo nace del lenguaje de programación Erlang, que, gracias a sus funciones prácticas que permiten el desarrollo de actividades al mismo tiempo, se crea Elixir como una alternativa que alcanza ese mismo nivel, pero siendo mucho más fácil de aprender.
 Erlang es el responsable de que podamos realizar multitareas, como, por ejemplo, mantener un servicio de telefonía y señal al mismo tiempo que el teléfono móvil actualiza software. Otro ejemplo es el hecho de que WhatsApp mantenga interconexión entre millones de usuarios sin colapsar. Todo es gracias a servidores con Erlang.
 
-Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir llegó para ocupar su lugar, aportando lo mejor de este lenguaje con una curva de aprendizaje mucho más sencilla e intuitiva. Así llega a nosotros un lenguaje que permite el desarrollo de proyectos a gran escala, con un alto manejo de información y datos, sin necesidad de comprender un código tan complejo. Y por eso se considera uno de los lenguajes con mayor potencial a futuro.
-
+Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir llegó para ocupar su lugar, aportando lo mejor de este lenguaje con una curva de aprendizaje mucho más sencilla e intuitiva. Así pues, es un lenguaje que permite el desarrollo de proyectos a gran escala, con un alto manejo de información y datos, sin necesidad de comprender un código tan complejo. Y por eso se considera uno de los lenguajes con mayor potencial a futuro.
 
 
 ***
@@ -81,28 +92,72 @@ Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya fina
 
 **Elixir** es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador tomó la sintaxis del código [Ruby](https://es.wikipedia.org/wiki/Ruby).
 
-Tiene su propio manejador de paquetes llamado [Hex](https://hex.pm/) en el que se puede encontrar librerías publicadas por la comunidad para facilitar el desarrollo de los sistemas.
-
-Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
-
 El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permitidas cosas que sí están permitidas en lenguajes con un tipado más débil, como JavaScript. Por ejemplo, la operación 1 + "1" es perfectamente válida en JavaScript, pero provoca un error de ejecución en Elixir.
 
-Las principales características del lenguaje de programación Elixir son:
+*** Tipado dinámico: No se declara el tipo explícitamente, se asigna en tiempo de ejecución.**
+*** Tipado fuerte: No hay conversiones implícitas entre tipos incompatibles.**
+*** Inferencia de tipos: Elixir detecta automáticamente el tipo de las variables.**
+*** Patrones de asignación: Se usa = para hacer matching de estructuras de datos.**
 
--Está basado en los lenguajes de programación Erlang y Ruby.
--Su sintaxis es fácil de entender.
--Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
--Es un lenguaje funcional (sus funciones son puras y los valores inmutables).
--Es un lenguaje distribuido (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
--Es un lenguaje concurrente (no requiere de un orden para su ejecución).
--Es un lenguaje resiliente (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
--Es un lenguaje rápido al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
--Trabaja con tipado dinámico (no hay que declarar y mantener los tipos de variables para cada operación).
+1. Tipado Dinámico
+No es necesario declarar el tipo de una variable antes de usarla.
+El tipo se asigna en tiempo de ejecución según el valor que almacena la variable.
+Se puede reasignar una variable con un valor de un tipo diferente.
+Ejemplo:
+
+elixir
+Copiar
+Editar
+x = 10        # x es un número entero
+x = "Hola"    # Ahora x es una cadena de texto
+En este caso, x primero es un número (integer), pero luego se le asigna un string, sin necesidad de especificar tipos.
+
+2. Tipado Fuerte
+No se permite la conversión implícita entre tipos incompatibles.
+Por ejemplo, no puedes sumar un número y un string directamente:
+Ejemplo incorrecto:
+
+elixir
+Copiar
+Editar
+IO.puts(10 + "5")   # Error: no se puede sumar un número y un string
+Forma correcta (conversión explícita):
+
+elixir
+Copiar
+Editar
+IO.puts(10 + String.to_integer("5"))  # Salida: 15
+3. Principales Tipos de Datos en Elixir
+Elixir ofrece varios tipos de datos, incluyendo:
+
+Números:
+integer (enteros): 1, -42, 1000
+float (decimales): 3.14, -0.25
+Booleanos: true, false
+Átomos: :ok, :error, :elixir
+Cadenas (Strings): "Hola mundo"
+Listas: [1, 2, 3, 4]
+Tuplas: {:ok, "Mensaje"}
+Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
+Funciones anónimas: fn x -> x * 2 end
+4. Inferencia de Tipo
+Elixir infiere automáticamente el tipo de los valores asignados a las variables.
+Puedes verificar el tipo con la función is_*.
+Ejemplo:
+
+elixir
+Copiar
+Editar
+IO.puts is_integer(10)      # true
+IO.puts is_float(3.14)      # true
+IO.puts is_atom(:ok)        # true
+IO.puts is_list([1, 2, 3])  # true
+
 
 
 **Paradigmas en los que enmarca**
 
-Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejaremos a un lado el tema de objetos y nos concentraremos principalmente en funciones y módulos.
+Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejando a un lado el tema de objetos para concentrarse principalmente en funciones y módulos.
 
 
 
@@ -160,7 +215,7 @@ En cualquier otro caso (true), devuelve "Hello planet Earth".
 **Empresas/Instituciones que están detrás Licencias de us**o 
 
 **Características destacables**
-
+Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
 
 ***
 

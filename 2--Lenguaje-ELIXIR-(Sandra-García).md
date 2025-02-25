@@ -185,7 +185,7 @@ Todo el código en Elixir, se organiza en módulos con defmodule y dentro de eso
 Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o privadas defp y solo accesibles si son llamadas desde dentro del mismo módulo. Las funciones en Elixir se distinguen por su nombre y número de parámetros (arity). La función get_message del ejemplo es descrita por el compilador de Elixir como get_message/1. Si tuviéramos otra función con el mismo nombre, pero que recibiera dos parámetros sería get_message/2.
 
 
-Este código en Elixir define un módulo llamado GenbetaDev.Syntax.Example1:
+GenbetaDev.Syntax.Example1:
 
 
 * **defmodule GenbetaDev.Syntax.Example1 do**: Define un módulo llamado GenbetaDev.Syntax.Example1. Todos los métodos o funciones dentro de este módulo pertenecerán a él.
@@ -195,7 +195,6 @@ option |> get_message |> IO.puts: Aquí, option se pasa como argumento a la func
 
 * **Función Privada get_message(opt):**
 Esta es una función privada (defp) que recibe un argumento llamado opt.
-
 Utiliza una expresión cond para evaluar diferentes casos:
 Si opt es igual a 1, devuelve "Hello".
 Si opt es igual a 2, devuelve "Hello, World".

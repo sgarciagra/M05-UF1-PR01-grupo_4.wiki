@@ -5,7 +5,7 @@ Autor: Grupo 4
 _________________________________________________________
 
 
-**1. HISTORIA DEL LENGUAJE** 
+## **1. HISTORIA DEL LENGUAJE** 
 | Desarrolla: **Eva Fioen**
 
 Historia del lenguaje (orígenes, versiones, visión de futuro)
@@ -15,7 +15,7 @@ Historia del lenguaje (orígenes, versiones, visión de futuro)
 ***
 
 
-**2. CAMPO DE APLICACIÓN** 
+## **2. CAMPO DE APLICACIÓN** 
 | Desarrolla: **Eva Fioen**
 
 Campo de aplicación con ejemplos reales
@@ -24,8 +24,8 @@ Campo de aplicación con ejemplos reales
 
 ***
 
-[**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** ](**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** )
-**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** 
+
+## **3. TIPADO DE VARIABLES / PARADIGMA / ENTORNO DE EJECUCIÓN** 
 | Desarrolla: **Martina del Pino**
 
 Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
@@ -75,7 +75,7 @@ El estado de un objeto se almacena en campos ( variables ), mientras que su comp
 En Java, el entorno de ejecución es de tipo interpretado y se basa en la Java Virtual Machine (JVM). El código fuente escrito en Java se compila primero en bytecode, un formato intermedio independiente de la plataforma. Luego, la JVM interpreta y ejecuta este bytecode en tiempo de ejecución, lo que permite que las aplicaciones Java son portables y puedan ejecutarse en diferentes sistemas operativos sin necesidad de recopilación.
 Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-In-Time (JIT), que traduce partes del bytecode a código máquina nativo en tiempo de ejecución, optimizando la ejecución del programa.
 
-**4. CURIOSIDADES** 
+## **4. CURIOSIDADES** 
 | Desarrolla: **Martina del Pino**
 
 
@@ -83,7 +83,7 @@ Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-
 
 ***
 
-**5. IDEs** 
+## **5. IDEs** 
 | Desarrolla: **Sandra García**
 
 Empresas/Instituciones que están detrás
@@ -94,7 +94,7 @@ Características destacables
 ***
 
 
-**6. FRAMEWORKS** 
+## **6. FRAMEWORKS** 
 | Desarrolla: **Sandra García**
 
 Empresas/Instituciones que están detrás

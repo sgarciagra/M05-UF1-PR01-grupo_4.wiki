@@ -206,42 +206,42 @@ En cualquier otro caso (true), devuelve "Hello planet Earth".
 
 ### **4. Curiosidades** 
 
-**⚡ 2. Concurrencia extrema sin estrés**
+**⚡ Concurrencia extrema sin estrés**
 
 Gracias a la Máquina Virtual de Erlang (BEAM), **Elixir **maneja miles o incluso millones de procesos en paralelo sin problemas de rendimiento.
 Empresas como WhatsApp usan BEAM para soportar millones de usuarios con pocos servidores.
 
-**🔄 3. "Todo es inmutable"**
+**🔄 "Todo es inmutable"**
 
 Las variables en Elixir son inmutables, lo que significa que no pueden cambiar su valor después de ser asignadas.
 Esto evita errores de estado compartido y hace que el código sea más seguro en entornos concurrentes.
 
-**🧩 4. Programación funcional pura**
+**🧩 Programación funcional pura**
 Elixir es un lenguaje funcional, lo que significa que favorece el uso de **funciones puras** (sin efectos secundarios).
 **No tiene bucles tradicionales (for, while),** sino que usa recursión y funciones de alto orden (map, reduce, filter).
 
-**🚀 5. Usado en empresas de alto tráfico**
+**🚀 Usado en empresas de alto tráfico**
 
 Empresas como Discord, Pinterest, Bleacher Report y Lonely Planet usan Elixir para manejar millones de usuarios en tiempo real.
 En Discord, Elixir permite manejar más de 5 millones de mensajes por segundo.
 
-**🔥 6. Supervisores: Código que nunca muere**
+**🔥 Supervisores: Código que nunca muere**
 
 En Elixir, los procesos pueden fallar, pero se reinician automáticamente usando supervisores.
 Este modelo de "Let it crash" viene de Erlang y permite que las aplicaciones sean altamente resilientes.
 
-**💎 7. Sintaxis inspirada en Ruby, pero con superpoderes**
+**💎 Sintaxis inspirada en Ruby, pero con superpoderes**
 La sintaxis de Elixir es clara y expresiva, similar a Ruby, pero con todas las ventajas de un lenguaje funcional.
 
-**🔌 8. Soporta Metaprogramación y Macros**
+**🔌 Soporta Metaprogramación y Macros**
 Puedes escribir código que genere código usando macros.
 Esto permite crear DSLs (Lenguajes específicos de dominio) dentro de Elixir.
 
-**🔮 9. Elixir tiene su propio framework web: Phoenix**
+**🔮 Elixir tiene su propio framework web: Phoenix**
 Phoenix es un framework web optimizado para rendimiento y escalabilidad.
 Es más rápido que Rails o Django y soporta WebSockets en tiempo real de forma nativa.
 
-**🏆 10. Comunidad pequeña pero poderosa**
+**🏆 Comunidad pequeña pero poderosa**
 Aunque no es tan popular como JavaScript o Python, la comunidad de Elixir es muy activa y entusiasta.
 Existen meetups, conferencias y recursos para aprender Elixir rápidamente.
 

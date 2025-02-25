@@ -85,12 +85,33 @@ Tiene su propio manejador de paquetes llamado [Hex](https://hex.pm/) en el que s
 
 Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
 
+El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permitidas cosas que sí están permitidas en lenguajes con un tipado más débil, como JavaScript. Por ejemplo, la operación 1 + "1" es perfectamente válida en JavaScript, pero provoca un error de ejecución en Elixir.
+
+Las principales características del lenguaje de programación Elixir son:
+
+-Está basado en los lenguajes de programación Erlang y Ruby.
+-Su sintaxis es fácil de entender.
+-Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
+-Es un lenguaje funcional (sus funciones son puras y los valores inmutables).
+-Es un lenguaje distribuido (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+-Es un lenguaje concurrente (no requiere de un orden para su ejecución).
+-Es un lenguaje resiliente (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+-Es un lenguaje rápido al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+-Trabaja con tipado dinámico (no hay que declarar y mantener los tipos de variables para cada operación).
+
+
 **Paradigmas en los que enmarca**
 
 Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigma de programación funcional, dejaremos a un lado el tema de objetos y nos concentraremos principalmente en funciones y módulos.
 
 
+
 **Ejecución: compilado/interpretado/híbrido**
+
+![Ejemplo Elixir](https://github.com/user-attachments/assets/9bea6615-4f1d-44e4-a299-f10726655ba5)
+
+
+
 
 
 ***

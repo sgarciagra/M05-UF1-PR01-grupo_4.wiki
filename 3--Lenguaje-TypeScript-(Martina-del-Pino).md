@@ -91,7 +91,19 @@ Los decoradores permiten modificar el comportamiento de clases, métodos o propi
 
 ## Paradigma
 
+Admite tanto el paradigma orientado a objetos (imperativo) como el paradigma funcional (declarativo).
+
+### Programación Orientada a Objetos (OOP):
+* Expande las capacidades de JavaScript al agregar clases, interfaces, herencia y modificadores de acceso.
+* Permite un enfoque basado en objetos para organizar el código.
+
+### Programación Funcional (FP):
+* Soporta programación funcional, utilizando funciones de orden superior, inmutabilidad, expresiones lambda y composición de funciones.
+
 ## Entorno de ejecución
+
+Es un lenguaje compilado pero de una manera diferente a lenguajes como C++ o Java. TypeScript usa un compilador (tsc) que convierte su código en JavaScript estándar para que pueda ejecutarse en cualquier navegador o entorno que soporte JavaScript
+
 
 # IDEs 
 

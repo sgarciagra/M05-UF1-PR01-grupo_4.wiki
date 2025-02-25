@@ -100,7 +100,7 @@ El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permi
 *** Patrones de asignación: Se usa = para hacer matching de estructuras de datos.**
 
 
-**1. Tipado Dinámico**
+> **1. Tipado Dinámico**
 
 No es necesario declarar el tipo de una variable antes de usarla.
 El tipo se asigna en tiempo de ejecución según el valor que almacena la variable.
@@ -112,7 +112,7 @@ Ejemplo:
 En este caso, x primero es un número (integer), pero luego se le asigna un string, sin necesidad de especificar tipos.
 
 
-**2. Tipado Fuerte**
+> **2. Tipado Fuerte**
 
 No se permite la conversión implícita entre tipos incompatibles.
 Por ejemplo, no puedes sumar un número y un string directamente:
@@ -127,7 +127,7 @@ Forma correcta (conversión explícita):
 
 
 
-**3. Principales Tipos de Datos en Elixir**
+> **3. Principales Tipos de Datos en Elixir**
 
 Elixir ofrece varios tipos de datos, incluyendo:
 
@@ -142,18 +142,12 @@ Números:
 * * Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
 * * Funciones anónimas: fn x -> x * 2 end
 
-**4. Inferencia de Tipo**
+> **4. Inferencia de Tipo**
 Elixir infiere automáticamente el tipo de los valores asignados a las variables.
 Puedes verificar el tipo con la función is_*.
+
 Ejemplo:
 
-elixir
-Copiar
-Editar
-IO.puts is_integer(10)      # true
-IO.puts is_float(3.14)      # true
-IO.puts is_atom(:ok)        # true
-IO.puts is_list([1, 2, 3])  # true
 
 
 

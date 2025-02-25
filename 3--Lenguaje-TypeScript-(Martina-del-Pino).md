@@ -2,7 +2,7 @@ Autor: Martina del Pino
 
 # Acerca de Typescript 
 
-1. HISTORIA DEL LENGUAJE 
+# HISTORIA DEL LENGUAJE 
 
 TypeScript es un lenguaje de programación desarrollado por Microsoft y lanzado en 2012 como un superconjunto de JavaScript. Su principal objetivo es agregar tipado estático opcional y características avanzadas para facilitar el desarrollo de aplicaciones a gran escala.
 
@@ -27,7 +27,7 @@ El equipo de desarrollo de Microsoft sigue actualizando TypeScript con mejoras e
 3. Nuevas características de tipado para hacer el lenguaje aún más seguro y expresivo.
 
 
-2. CAMPO DE APLICACIÓN 
+# CAMPO DE APLICACIÓN 
 
 TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarrollo de software, principalmente en aplicaciones basadas en JavaScript. Sus principales campos de aplicación incluyen:
 
@@ -37,7 +37,7 @@ TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarroll
 4. Desarrollo de videojuegos.
 5. Desarrollo en la nube y microservicios.
 
-3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN 
+# TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN 
 
 ## Declaración e Inicialización de Variables
 
@@ -47,12 +47,12 @@ TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarroll
 
 ## Entorno de ejecución
 
-4. CURIOSIDADES 
+# CURIOSIDADES 
 
-5. IDEs 
+# IDEs 
 
 Empresas/Instituciones que están detrás Licencias de uso Características destacables
 
-6. FRAMEWORKS 
+# FRAMEWORKS 
 
 Empresas/Instituciones que están detrás Licencias de uso Características destacables

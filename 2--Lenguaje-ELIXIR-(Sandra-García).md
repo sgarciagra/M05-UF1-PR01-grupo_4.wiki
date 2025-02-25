@@ -15,14 +15,14 @@ Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%
 Las principales características del lenguaje de programación Elixir son:
 
 -Está basado en los lenguajes de programación Erlang y Ruby.
--Su sintaxis es fácil de entender.
+-Su sintaxis es **fácil de entender**.
 -Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
--Es un lenguaje funcional (sus funciones son puras y los valores inmutables).
--Es un lenguaje distribuido (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
--Es un lenguaje concurrente (no requiere de un orden para su ejecución).
--Es un lenguaje resiliente (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
--Es un lenguaje rápido al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
--Trabaja con tipado dinámico (no hay que declarar y mantener los tipos de variables para cada operación).
+-Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
+-Es un lenguaje **distribuido **(Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+-Es un lenguaje **concurrente **(no requiere de un orden para su ejecución).
+-Es un lenguaje **resiliente **(gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+-Es un lenguaje **rápido **al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+-Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
 
 
 **Versiones**
@@ -73,15 +73,15 @@ Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya fina
 
 **Ejemplos reales**
 
-* WhatsApp, teniendo 2 mil millones de usuarios solo necesitaban un equipo de 50 ingenieros de desarrollo y operaciones.
+* **WhatsApp**, teniendo 2 mil millones de usuarios solo necesitaban un equipo de 50 ingenieros de desarrollo y operaciones.
 
-* Bleacher Report, un sitio web de deportes, migraron a Elixir y bajaron la cantidad de servidores de 150 a 5.
+* **Bleacher Report**, un sitio web de deportes, migraron a Elixir y bajaron la cantidad de servidores de 150 a 5.
 
-* Discord, es una aplicación de VoIP (para gamers) que permite comunicar via voz, texto y videos, 56 millones de usuarios.
+* **Discord**, es una aplicación de VoIP (para gamers) que permite comunicar via voz, texto y videos, 56 millones de usuarios.
 
-* Otro ejemplo es Pinterest, la plataforma ideal para los artistas, donde podrás encontrar toda clase de proyecto artístico, desde imágenes, manualidades, y mucho más
+* Otro ejemplo es **Pinterest**, la plataforma ideal para los artistas, donde se encuentran toda clase de proyectos artísticos, desde imágenes, manualidades, etc...
 
-* Elixir puede utilizarse como lenguaje de desarrollo web en el backend. Si queremos desarrollar páginas web con Elixir podemos hacer uso del framework Phoenix.
+* Elixir puede utilizarse como lenguaje de **desarrollo web en el backend**. Si queremos desarrollar páginas web con Elixir podemos hacer uso del framework Phoenix.
 
 ***
 
@@ -99,48 +99,50 @@ El tipado de Elixir, aun siendo dinámico, es fuerte, por lo que no están permi
 *** Inferencia de tipos: Elixir detecta automáticamente el tipo de las variables.**
 *** Patrones de asignación: Se usa = para hacer matching de estructuras de datos.**
 
-1. Tipado Dinámico
+
+**1. Tipado Dinámico**
+
 No es necesario declarar el tipo de una variable antes de usarla.
 El tipo se asigna en tiempo de ejecución según el valor que almacena la variable.
 Se puede reasignar una variable con un valor de un tipo diferente.
+
 Ejemplo:
 
-elixir
-Copiar
-Editar
-x = 10        # x es un número entero
-x = "Hola"    # Ahora x es una cadena de texto
+
 En este caso, x primero es un número (integer), pero luego se le asigna un string, sin necesidad de especificar tipos.
 
-2. Tipado Fuerte
+
+**2. Tipado Fuerte**
+
 No se permite la conversión implícita entre tipos incompatibles.
 Por ejemplo, no puedes sumar un número y un string directamente:
+
 Ejemplo incorrecto:
 
-elixir
-Copiar
-Editar
-IO.puts(10 + "5")   # Error: no se puede sumar un número y un string
+
+
+
 Forma correcta (conversión explícita):
 
-elixir
-Copiar
-Editar
-IO.puts(10 + String.to_integer("5"))  # Salida: 15
-3. Principales Tipos de Datos en Elixir
+
+
+
+**3. Principales Tipos de Datos en Elixir**
+
 Elixir ofrece varios tipos de datos, incluyendo:
 
 Números:
-integer (enteros): 1, -42, 1000
-float (decimales): 3.14, -0.25
-Booleanos: true, false
-Átomos: :ok, :error, :elixir
-Cadenas (Strings): "Hola mundo"
-Listas: [1, 2, 3, 4]
-Tuplas: {:ok, "Mensaje"}
-Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
-Funciones anónimas: fn x -> x * 2 end
-4. Inferencia de Tipo
+* * integer (enteros): 1, -42, 1000
+* * float (decimales): 3.14, -0.25
+* * Booleanos: true, false
+* * Átomos: :ok, :error, :elixir
+* * Cadenas (Strings): "Hola mundo"
+* * Listas: [1, 2, 3, 4]
+* * Tuplas: {:ok, "Mensaje"}
+* * Mapas (Diccionarios clave-valor): %{nombre: "Juan", edad: 30}
+* * Funciones anónimas: fn x -> x * 2 end
+
+**4. Inferencia de Tipo**
 Elixir infiere automáticamente el tipo de los valores asignados a las variables.
 Puedes verificar el tipo con la función is_*.
 Ejemplo:

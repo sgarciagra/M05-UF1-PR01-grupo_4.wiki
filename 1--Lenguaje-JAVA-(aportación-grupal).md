@@ -49,17 +49,17 @@ ej : int edad = 25; double precio = 99.99; boolean esMayor = true; String nombre
 
 ## Tipos de Variables en Java 
 Las variables en Java se clasifican en tres tipos principales:
-### Variables locales:
+# Variables locales:
 1. Se declaran dentro de un método.
 2. Solo pueden usarse dentro de ese mismo método.
 3. No tienen un valor predeterminado y deben inicializarse antes de su uso.
 
-### Variables de instancia:
+# Variables de instancia:
 1. Se declaran dentro de una clase pero fuera de cualquier método.
 2. Son propias de cada instancia (objeto) de la clase.
 3. Pueden tener valores predeterminados.
 
-### Variables de clase (estáticas):
+# Variables de clase (estáticas):
 1. Se declaran con la palabra clave static.
 2. Son compartidas por todas las instancias de la clase.
 3. Se acceden directamente desde la clase sin necesidad de crear un objeto.

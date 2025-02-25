@@ -107,9 +107,12 @@ Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigm
 
 
 **Ejecución: compilado/interpretado/híbrido**
+La sintaxis se basa en la sintaxis de Ruby
 
 ![Ejemplo Elixir](https://github.com/user-attachments/assets/9bea6615-4f1d-44e4-a299-f10726655ba5)
 
+
+Todo el código en Elixir, se organiza en módulos con defmodule y dentro de esos módulos se declaran las funciones que compondrán nuestra aplicación. Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o privadas defp y solo accesibles si son llamadas desde dentro del mismo módulo. Las funciones en Elixir se distinguen por su nombre y número de parámetros (arity). La función get_message del ejemplo, es descrita por el compilador de Elixir como get_message/1. Si tuviéramos otra función con el mismo nombre, pero que recibiera dos parámetros sería get_message/2.
 
 
 

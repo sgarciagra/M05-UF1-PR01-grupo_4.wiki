@@ -115,7 +115,18 @@ Empresas/Instituciones que están detrás Licencias de uso Características dest
 
 # FRAMEWORKS 
 
-Empresas/Instituciones que están detrás Licencias de uso Características destacables
+Los 10 frameworks más populares que se pueden usar con TypeScript:
+
+1. Angular: Framework completo para el desarrollo de aplicaciones web de una sola página (SPA) basado en TypeScript. Es muy popular en grandes proyectos y empresas.
+2. NestJS: Framework para aplicaciones backend, basado en Node.js y TypeScript. Ofrece una estructura modular y se inspira en Angular para la organización de código.
+3. React : Biblioteca para la construcción de interfaces de usuario que, aunque no es un framework en sentido estricto, es muy utilizado con TypeScript para construir aplicaciones de una sola página (SPA).
+4. Next.js: Framework para React que facilita el desarrollo de aplicaciones con renderizado en el lado del servidor (SSR) y generación de sitios estáticos.
+5. Vue 3 : Framework progresivo que facilita la creación de interfaces de usuario y es completamente compatible con TypeScript en su versión 3.
+6. SvelteKit: Framework que usa Svelte para crear aplicaciones web rápidas y reactivas, con soporte completo para TypeScript.
+7. Express.js : Framework minimalista y flexible para aplicaciones web y API en Node.js, ampliamente utilizado con TypeScript para mejorar la seguridad y escalabilidad del código.
+8. Ionic : Framework para desarrollar aplicaciones móviles híbridas utilizando tecnologías web como HTML, CSS y JavaScript, con soporte robusto para TypeScript.
+9. LoopBack 4: Framework para crear API RESTful y microservicios utilizando Node.js y TypeScript, ideal para aplicaciones backend escalables.
+10. Gatsby: Framework basado en React que permite crear sitios web estáticos y aplicaciones web con optimización de rendimiento, utilizando TypeScript para mejorar la seguridad y el mantenimiento del código.
 
 # CURIOSIDADES 
 Empresas/Instituciones que están detrás Licencias de uso Características destacables

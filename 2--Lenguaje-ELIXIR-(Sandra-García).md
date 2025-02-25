@@ -360,10 +360,9 @@ Ideal para: Usuarios avanzados de Vim.
 
 ### **6. Frameworks**
 
-**Empresas/Instituciones que están detrás Licencias de us**o 
+Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/). Es el framwork más popular y, para quien quiera iniciarse en Elixir, es el más adecuado, pues tiene más documentación y soporte.
 
-**Características destacables**
-Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/)
+
 
 ***
 

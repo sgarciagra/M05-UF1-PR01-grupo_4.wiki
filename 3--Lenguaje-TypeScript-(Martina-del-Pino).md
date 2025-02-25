@@ -1,8 +1,8 @@
 Autor: Martina del Pino
 
-# Acerca de Typescript: 
+# Acerca de Typescript 
 
-## HISTORIA DEL LENGUAJE 
+# HISTORIA DEL LENGUAJE 
 
 TypeScript es un lenguaje de programación desarrollado por Microsoft y lanzado en 2012 como un superconjunto de JavaScript. Su principal objetivo es agregar tipado estático opcional y características avanzadas para facilitar el desarrollo de aplicaciones a gran escala.
 
@@ -10,10 +10,10 @@ Antes de TypeScript, JavaScript carecía de un sistema de tipos robusto, lo que 
 
 A diferencia de otros lenguajes que compilan a JavaScript, TypeScript no busca reemplazarlo, sino extenderlo. Todo código JavaScript válido también es código TypeScript válido. Esto permite que los desarrolladores adopten TypeScript de manera progresiva sin necesidad de reescribir grandes partes de su código.
 
-### Evolución y versiones destacadas
+## Evolución y versiones destacadas
 Desde su lanzamiento, TypeScript ha tenido múltiples actualizaciones que han mejorado su rendimiento, compatibilidad y herramientas para los desarrolladores. 
 
-**Algunas versiones importantes son:**
+### Algunas versiones importantes son:
 1. TypeScript 1.0 (2014): Primera versión estable, con soporte básico para tipado y clases.
 2. TypeScript 2.0 (2016): Introdujo características como tipos opcionales, null y undefined más seguros, y el operador readonly.
 3. TypeScript 3.0 (2018): Agregó soporte para parámetros de tipo en tuplas, nuevas utilidades de tipos y mejoras en el rendimiento del compilador.
@@ -27,7 +27,7 @@ El equipo de desarrollo de Microsoft sigue actualizando TypeScript con mejoras e
 3. Nuevas características de tipado para hacer el lenguaje aún más seguro y expresivo.
 
 
-## CAMPO DE APLICACIÓN 
+# CAMPO DE APLICACIÓN 
 
 TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarrollo de software, principalmente en aplicaciones basadas en JavaScript. Sus principales campos de aplicación incluyen:
 
@@ -37,22 +37,69 @@ TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarroll
 4. Desarrollo de videojuegos.
 5. Desarrollo en la nube y microservicios.
 
-## TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN 
+# TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN 
 
-### Declaración e Inicialización de Variables
+TypeScript sigue un sistema de tipado robusto y flexible, permitiendo escribir código más seguro y escalable, lo que significa que cada variable tiene un tipo de dato asociado. Sin embargo, el compilador puede inferir automáticamente el tipo de una variable según el valor asignado, sin necesidad de declararlo explícitamente.
 
-### Tipos de Variables
+## Declaración e Inicialización de Variables
 
-### Paradigma
+El alcance de una variable determina desde dónde se puede acceder a ella dentro de un programa. En TypeScript, existen tres tipos principales de ámbitos:
 
-### Entorno de ejecución
+### Ámbito global:
+* Se aplica a las variables declaradas fuera de cualquier función o clase.
+* Son accesibles desde cualquier parte del código.
 
-## CURIOSIDADES 
+### Ámbito de clase:
+* También llamadas campos, son variables declaradas dentro de una clase pero fuera de sus métodos.
+* Se accede a ellas mediante instancias de la clase o, si son estáticas, a través del nombre de la clase.
 
-## IDEs 
+### Ámbito local:
+* Se aplica a variables declaradas dentro de funciones, bloques (if, for, etc.).
+* Solo son accesibles dentro del bloque donde fueron definidas
+
+### Las variables se declaran usando let o const:
+let: Permite declarar variables con ámbito de bloque. Su valor puede cambiar después de la asignación inicial.
+const: Se usa para declarar constantes, es decir, valores que no pueden ser reasignados. También tienen ámbito de bloque.
+
+## Tipos de datos
+
+Ofrece una amplia variedad de tipos para definir variables y estructuras de datos. Se pueden clasificar en las siguientes categorías:
+
+### Tipos Primitivos
+Son los tipos básicos presentes en la mayoría de los lenguajes de programación:
+* number → Números enteros y decimales (let edad: number = 30;).
+* bigint → Números enteros grandes (let numeroGrande: bigint = 9007199254740991n;).
+* string → Cadenas de texto (let nombre: string = "Juan";).
+* boolean → Valores true o false (let activo: boolean = true;).
+* symbol → Identificadores únicos.
+* any → Puede almacenar cualquier tipo de dato (se recomienda evitar su uso).
+* void → Indica que una función no devuelve valor.
+* null y undefined → Representan valores vacíos o no inicializados.
+
+### Tipos Definidos por el Usuario
+Son estructuras personalizadas para representar información específica de la aplicación:
+* enum → Permite definir un conjunto de valores constantes
+* class → Para definir objetos y su comportamiento.
+* array → Para listas de valores. Ejemplo: let numeros: number[] = [1, 2, 3];.
+* function → Define funciones con tipos específicos para parámetros y retorno.
+
+### Tipos Genéricos
+Permiten crear componentes reutilizables que trabajan con diferentes tipos de datos sin especificarlos previamente.
+
+### Decoradores
+Los decoradores permiten modificar el comportamiento de clases, métodos o propiedades mediante metadatos
+
+## Paradigma
+
+## Entorno de ejecución
+
+# IDEs 
 
 Empresas/Instituciones que están detrás Licencias de uso Características destacables
 
-## FRAMEWORKS 
+# FRAMEWORKS 
 
+Empresas/Instituciones que están detrás Licencias de uso Características destacables
+
+# CURIOSIDADES 
 Empresas/Instituciones que están detrás Licencias de uso Características destacables

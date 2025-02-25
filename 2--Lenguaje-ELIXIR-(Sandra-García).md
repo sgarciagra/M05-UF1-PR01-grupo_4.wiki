@@ -14,23 +14,23 @@ Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%
 
 Las principales características del lenguaje de programación Elixir son:
 
--Está basado en los lenguajes de programación Erlang y Ruby.
+> * Está basado en los lenguajes de programación Erlang y Ruby.
 
--Su sintaxis es **fácil de entender**.
+> * Su sintaxis es **fácil de entender**.
 
--Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
+> * Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
 
--Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
+> * Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
 
--Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+> * Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
 
--Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
+> * Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
 
--Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+> * Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
 
--Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+> * Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
 
--Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
+> * Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
 
 
 

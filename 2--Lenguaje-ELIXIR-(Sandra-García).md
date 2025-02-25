@@ -12,26 +12,6 @@ Es un lenguaje de programación funcional creado por **José Valim (Universidad 
 
 Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%C3%B3n)) se ejecuta por encima de la máquina virtual [Erlang](https://www.erlang.org/blog/a-brief-beam-primer/), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de **1980 por Ericsson**, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia en la construcción de sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
 
-Las principales características del lenguaje de programación Elixir son:
-> 
-* Está basado en los lenguajes de programación Erlang y Ruby.
-
-* Su sintaxis es **fácil de entender**.
-
-* Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
-
-* Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
-
-* Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
-
-* Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
-
-* Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
-
-* Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
-
-* Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
-
 
 
 **Versiones**
@@ -70,18 +50,29 @@ Por lo tanto, se trata un lenguaje que permite el desarrollo de proyectos a gran
 
 Elixir fue concebido como un lenguaje cuyo valor primordial es el manejo de datos de información a gran escala. Por esta razón, dentro de sus funciones o bien, su propósito, es crear programas o aplicaciones que puedan albergar grandes cantidades de información en un mismo punto. Todo esto, con la característica fundamental de que no sea un desarrollo demasiado complejo.
 
-Las aplicaciones escritas en Elixir cuentan con algunas características que las hacen ideales para ambientes de alto tráfico, la Erlang VM permite ejecutar sistemas:
+Las aplicaciones escritas en Elixir cuentan con algunas características que las hacen ideales para ambientes de alto tráfico:
 
-* Concurrentes
-* Con baja latencia
-* Escalables
-* Distribuidos
-* Tolerantes a fallas
+* Está basado en los lenguajes de programación Erlang y Ruby.
 
-Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede realizar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
+* Su sintaxis es **fácil de entender**.
 
+* Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
 
-Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+* Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
+
+* Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+
+* Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
+
+* Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+
+* Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
+
+* Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
+
+La máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede realizar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
+
+Permite a los desarrolladores, por ejemplo, poder crear  un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
 
 
 **Ejemplos reales**

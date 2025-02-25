@@ -137,7 +137,7 @@ Todo el código en Elixir, se organiza en módulos con defmodule y dentro de eso
 ***
 
 
-### **6. FRAMEWORKS**
+### **6. Frameworks**
 
 **Empresas/Instituciones que están detrás Licencias de us**o 
 

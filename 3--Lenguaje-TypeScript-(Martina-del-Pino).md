@@ -26,13 +26,18 @@ El equipo de desarrollo de Microsoft sigue actualizando TypeScript con mejoras e
 2. Optimizaciones en el rendimiento del compilador y el editor de código.
 3. Nuevas características de tipado para hacer el lenguaje aún más seguro y expresivo.
 
+
 2. CAMPO DE APLICACIÓN 
 
-Campo de aplicación con ejemplos reales
+TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarrollo de software, principalmente en aplicaciones basadas en JavaScript. Sus principales campos de aplicación incluyen:
+
+1. Desarrollo web (Front-end y Back-end).
+2. Desarrollo de aplicaciones móviles.
+3. Desarrollo de herramientas de línea de comandos (CLI).
+4. Desarrollo de videojuegos.
+5. Desarrollo en la nube y microservicios.
 
 3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN 
-
-Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
 
 ## Declaración e Inicialización de Variables
 

@@ -254,7 +254,9 @@ Existen meetups, conferencias y recursos para aprender Elixir rápidamente.
 **🔹1. VS Code (Visual Studio Code) ✅ Recomendado**
 
 Empresa: Microsoft
+
 Licencia: [MIT (código fuente) + Licencia propietaria (binarios)](https://github.com/microsoft/vscode)
+
 Extensión: [ElixirLS (Elixir Language Server)](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls)
 
 Características:
@@ -271,8 +273,8 @@ Ideal para: Programadores de Elixir de todos los niveles.
 
 Empresa: JetBrains
 Licencia:
-Community Edition: Apache 2.0 (Open-source y gratuita).
-Ultimate Edition: Licencia propietaria de pago.
+* Community Edition: Apache 2.0 (Open-source y gratuita).
+* Ultimate Edition: Licencia propietaria de pago.
 
 Requiere: Instalar el [plugin de Elixir](https://plugins.jetbrains.com/plugin/7522-elixir).
 
@@ -306,7 +308,6 @@ Empresa: Proyecto GNU (Free Software Foundation)
 
 Licencia: GPL v3 (100% Software Libre)
 
-
 Paquete: Alchemist
 
 Características:
@@ -318,10 +319,11 @@ Características:
 Ideal para: Desarrolladores avanzados que ya usan Emacs.
 
 **🔹 5. Vim / Neovim**
+
 Empresa: Comunidad Open Source
 Licencia:
-Vim: Licencia Vim (similar a GPL, pero permite distribución sin código fuente).
-Neovim: Apache 2.0 (100% Open Source).
+* Vim: Licencia Vim (similar a GPL, pero permite distribución sin código fuente).
+* Neovim: Apache 2.0 (100% Open Source).
 
 
 Plugins recomendados:

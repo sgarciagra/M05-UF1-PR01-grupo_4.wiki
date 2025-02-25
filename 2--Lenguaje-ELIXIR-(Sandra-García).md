@@ -10,7 +10,7 @@ __________________________________________________
 
 Es un lenguaje de programación funcional creado por **José Valim (Universidad de Sao Paulo) en 2011**, en el contexto de un proyecto de la empresa de consultoría de software ___Plataformatec___, por el que se buscaba la máxima eficiencia de la máquina virtual **Erlang** pero con una menor complejidad en el aprendizaje de su lenguaje madre (Erlang).
 
-Es decir, **Elixir **se ejecuta por encima de la máquina virtual Erlang (BEAM), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de **1980 por Ericsson**, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia en la construcción de sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
+Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%C3%B3n)) se ejecuta por encima de la máquina virtual [Erlang](https://www.erlang.org/blog/a-brief-beam-primer/), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de **1980 por Ericsson**, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia en la construcción de sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
 
 
 **Versiones**
@@ -54,10 +54,10 @@ Las aplicaciones escritas en Elixir cuentan con algunas características que las
 * Distribuidos
 * Tolerantes a fallas
 
-Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede ejecutar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
+Esta máquina virtual ejecuta procesos (diferentes a los procesos del sistema operativo) que son mucho más ligeros y puede realizar millones de ellos a la vez. La comunicación entre ellos es a través de mensajes.
 
 
-Permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
+Permite a los desarrolladores poder crear  un sinfín de aplicaciones, cuya finalidad principal será el poder almacenar y utilizar grandes cantidades de información al mismo tiempo.
 
 
 **Ejemplos reales**
@@ -79,7 +79,7 @@ Permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, c
 
 **Tipado de las variables**
 
-**Elixir **es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador José Valim tomó la sintaxis del código Ruby.
+**Elixir** es un lenguaje dinámico y funcional, esto quiere decir que no se necesita declarar los tipos de datos en el código, y que usa funciones para la transformación de datos, no soporta orientación a objetos. Su creador tomó la sintaxis del código [Ruby](https://es.wikipedia.org/wiki/Ruby).
 
 Tiene su propio manejador de paquetes llamado [Hex](https://hex.pm/) en el que se puede encontrar librerías publicadas por la comunidad para facilitar el desarrollo de los sistemas.
 
@@ -107,14 +107,32 @@ Cuando nos encontremos desarrollando en Elixir lo haremos utilizando el paradigm
 
 
 **Ejecución: compilado/interpretado/híbrido**
-La sintaxis se basa en la sintaxis de Ruby
+
+La sintaxis se basa en la sintaxis de **Ruby**
+
+Ejemplo: 
 
 ![Ejemplo Elixir](https://github.com/user-attachments/assets/9bea6615-4f1d-44e4-a299-f10726655ba5)
 
 
-Todo el código en Elixir, se organiza en módulos con defmodule y dentro de esos módulos se declaran las funciones que compondrán nuestra aplicación. Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o privadas defp y solo accesibles si son llamadas desde dentro del mismo módulo. Las funciones en Elixir se distinguen por su nombre y número de parámetros (arity). La función get_message del ejemplo, es descrita por el compilador de Elixir como get_message/1. Si tuviéramos otra función con el mismo nombre, pero que recibiera dos parámetros sería get_message/2.
+Todo el código en Elixir, se organiza en módulos con defmodule y dentro de esos módulos se declaran las funciones que compondrán nuestra aplicación. 
+Las funciones pueden ser públicas def y accesibles desde fuera del módulo, o privadas defp y solo accesibles si son llamadas desde dentro del mismo módulo. Las funciones en Elixir se distinguen por su nombre y número de parámetros (arity). La función get_message del ejemplo es descrita por el compilador de Elixir como get_message/1. Si tuviéramos otra función con el mismo nombre, pero que recibiera dos parámetros sería get_message/2.
+
+este código en Elixir define un módulo llamado GenbetaDev.Syntax.Example1. Aquí tienes una descripción de lo que hace cada parte:
 
 
+*** defmodule GenbetaDev.Syntax.Example1 do**: Define un módulo llamado GenbetaDev.Syntax.Example1. Todos los métodos o funciones dentro de este módulo pertenecerán a él.
+
+* **Función print(option):** Esta función toma un argumento llamado option.
+option |> get_message |> IO.puts: Aquí, option se pasa como argumento a la función get_message, que devuelve un mensaje basado en el valor de option. Luego, el resultado se imprime en la consola usando IO.puts.
+
+* **Función Privada get_message(opt):**
+Esta es una función privada (defp) que recibe un argumento llamado opt.
+
+Utiliza una expresión cond para evaluar diferentes casos:
+Si opt es igual a 1, devuelve "Hello".
+Si opt es igual a 2, devuelve "Hello, World".
+En cualquier otro caso (true), devuelve "Hello planet Earth".
 
 
 ***

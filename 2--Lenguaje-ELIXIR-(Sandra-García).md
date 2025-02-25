@@ -339,7 +339,7 @@ Características:
 
 Ideal para: Usuarios avanzados de Vim.
 
-¿Cuál elegir?
+**¿Cuál elegir?**
 
 
 ✅ Si buscas facilidad y productividad → VS Code con ElixirLS
@@ -501,7 +501,7 @@ Ideal para:
 
 
 
-¿Cuál elegir?
+**¿Cuál elegir?**
 
 
 ✅ Para desarrollo web: Phoenix

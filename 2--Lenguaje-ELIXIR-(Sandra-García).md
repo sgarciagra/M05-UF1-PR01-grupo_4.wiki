@@ -363,7 +363,7 @@ Ideal para: Usuarios avanzados de Vim.
 Para la parte web, Chris McCord creó un framework web para aplicaciones que requieren comunicaciones en tiempo real [Phoenix](https://www.phoenixframework.org/). Es el framwork más popular y, para quien quiera iniciarse en Elixir, es el más adecuado, pues tiene más documentación y soporte.
 
 
-🔹 1. Phoenix 🚀 (El más popular)
+**🔹 1. Phoenix 🚀 (El más popular)**
 
 Empresa: Comunidad Open Source (Mantenido por DockYard y Chris McCord)
 
@@ -390,7 +390,7 @@ Ideal para:
 ✅ Alternativa más rápida y concurrente a Rails o Django.
 
 
-🔹 2. Nerves 🤖 (Para IoT y hardware)
+**🔹 2. Nerves 🤖 (Para IoT y hardware)**
 
 Empresa: Comunidad Open Source (Apoyado por DockYard y la Fundación Nerves)
 
@@ -415,7 +415,7 @@ Ideal para:
 ✅ Empresas que buscan una alternativa a C/C++ en hardware.
 
 
-🔹 3. Broadway 📦 (Procesamiento de datos en tiempo real)
+**🔹 3. Broadway 📦 (Procesamiento de datos en tiempo real)**
 
 Empresa: Mantenido por Plataformatec (ahora parte de Nubank)
 
@@ -437,7 +437,7 @@ Ideal para:
 
 ✅ Alternativa a Apache Flink o Spark Streaming.
 
-🔹 4. Ash Framework 🔥 (Para desarrollo rápido de APIs y sistemas empresariales)
+**🔹 4. Ash Framework 🔥 (Para desarrollo rápido de APIs y sistemas empresariales)**
 
 Empresa: Comunidad Open Source
 
@@ -459,7 +459,7 @@ Ideal para:
 
 ✅ Alternativa a Django REST Framework o Ruby Grape.
 
-🔹 5. Scenic 🖥 (Para interfaces gráficas en Elixir)
+**🔹 5. Scenic 🖥 (Para interfaces gráficas en Elixir)**
 
 Empresa: Comunidad Open Source
 
@@ -479,7 +479,7 @@ Ideal para:
 
 ✅ Sistemas con pantallas táctiles y dashboards gráficos.
 
-🔹 6. Axon 🧠 (Machine Learning en Elixir)
+**🔹 6. Axon 🧠 (Machine Learning en Elixir)**
 
 Empresa: Comunidad Open Source (Creado por Sean Moriarity)
 

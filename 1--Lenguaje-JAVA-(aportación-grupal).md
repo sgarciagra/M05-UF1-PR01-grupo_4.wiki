@@ -71,7 +71,7 @@ Las variables en Java se clasifican en tres tipos principales:
 Java sigue un paradigma imperativo basado en la Programación Orientada a Objetos (POO). En este enfoque, el software se modela mediante objetos, que combinan estado y comportamiento.
 El estado de un objeto se almacena en campos ( variables ), mientras que su comportamiento se define a través de métodos ( funciones ). Estos métodos operan sobre el estado interno del objeto y permiten la interacción entre distintos objetos, facilitando la modularidad, reutilización y mantenimiento del código.
 
-## ENTORNO DE EJECUCIÓN
+## Entorno de ejecución 
 
 En Java, el entorno de ejecución es de tipo interpretado y se basa en la Java Virtual Machine (JVM). El código fuente escrito en Java se compila primero en bytecode, un formato intermedio independiente de la plataforma. Luego, la JVM interpreta y ejecuta este bytecode en tiempo de ejecución, lo que permite que las aplicaciones Java son portables y puedan ejecutarse en diferentes sistemas operativos sin necesidad de recopilación.
 Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-In-Time (JIT), que traduce partes del bytecode a código máquina nativo en tiempo de ejecución, optimizando la ejecución del programa.

@@ -87,9 +87,16 @@ Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-
 ## **5. IDEs** 
 | Desarrolla: **Sandra García**
 
-Empresas/Instituciones que están detrás
-Licencias de uso
-Características destacables
+📌 <strong data-start="217" data-end="235">Resumen rápido</strong></h3>
+
+
+
+
+✅ ¿Cuál elegir?
+Para desarrollo profesional: IntelliJ IDEA (Ultimate)
+Para código abierto y empresas: Eclipse
+Para proyectos educativos y livianos: NetBeans
+Para desarrollo rápido y ligero: VS Code
 
 
 ***
@@ -98,10 +105,13 @@ Características destacables
 ## **6. FRAMEWORKS** 
 | Desarrolla: **Sandra García**
 
-Empresas/Instituciones que están detrás
-Licencias de uso
-Características destacables
 
+
+✅ ¿Cuál elegir?
+Para microservicios: Spring Boot, Quarkus, Micronaut
+Para aplicaciones empresariales: Jakarta EE, Hibernate
+Para desarrollo web rápido: Play Framework, JHipster
+Para aplicaciones asincrónicas: Vert.x
 
 ***
 

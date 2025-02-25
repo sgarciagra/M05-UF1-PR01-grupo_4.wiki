@@ -13,7 +13,7 @@ A diferencia de otros lenguajes que compilan a JavaScript, TypeScript no busca r
 ### Evolución y versiones destacadas
 Desde su lanzamiento, TypeScript ha tenido múltiples actualizaciones que han mejorado su rendimiento, compatibilidad y herramientas para los desarrolladores. 
 
-### Algunas versiones importantes son:
+**Algunas versiones importantes son:**
 1. TypeScript 1.0 (2014): Primera versión estable, con soporte básico para tipado y clases.
 2. TypeScript 2.0 (2016): Introdujo características como tipos opcionales, null y undefined más seguros, y el operador readonly.
 3. TypeScript 3.0 (2018): Agregó soporte para parámetros de tipo en tuplas, nuevas utilidades de tipos y mejoras en el rendimiento del compilador.

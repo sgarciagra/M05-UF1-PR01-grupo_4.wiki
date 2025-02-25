@@ -31,7 +31,7 @@ Campo de aplicación con ejemplos reales
 
 Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/interpretado/híbrido.
 
-En Java, las variables son contenedores que almacenan y manipulan datos dentro de un programa. Cada variable tiene un tipo de dato específico y solo puede almacenar valores de ese tipo.
+En Java, las variables son contenedores que almacenan y manipulan datos dentro de un programa. Cada variable tiene un tipo de dato específico y solo puede almacenar valores de ese tipo, lo que hace que Java sea un lenguaje de tipado estático y fuerte. Esto significa que los tipos de datos se verifican en tiempo de compilación, evitando errores por incompatibilidades y mejorando la seguridad del código.
 
 ### Java maneja dos categorías principales de tipos de datos:
 1. Tipos de datos primitivos: incluyen números enteros (int), números decimales (double), valores booleanos (boolean), caracteres (char), entre otros.
@@ -66,6 +66,15 @@ Las variables en Java se clasifican en tres tipos principales:
 3. Se acceden directamente desde la clase sin necesidad de crear un objeto.
 
 
+## Paradigma
+
+Java sigue un paradigma imperativo basado en la Programación Orientada a Objetos (POO). En este enfoque, el software se modela mediante objetos, que combinan estado y comportamiento.
+El estado de un objeto se almacena en campos ( variables ), mientras que su comportamiento se define a través de métodos ( funciones ). Estos métodos operan sobre el estado interno del objeto y permiten la interacción entre distintos objetos, facilitando la modularidad, reutilización y mantenimiento del código.
+
+## ENTORNO DE EJECUCIÓN
+
+En Java, el entorno de ejecución es de tipo interpretado y se basa en la Java Virtual Machine (JVM). El código fuente escrito en Java se compila primero en bytecode, un formato intermedio independiente de la plataforma. Luego, la JVM interpreta y ejecuta este bytecode en tiempo de ejecución, lo que permite que las aplicaciones Java son portables y puedan ejecutarse en diferentes sistemas operativos sin necesidad de recopilación.
+Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-In-Time (JIT), que traduce partes del bytecode a código máquina nativo en tiempo de ejecución, optimizando la ejecución del programa.
 
 **4. CURIOSIDADES** 
 | Desarrolla: **Martina del Pino**

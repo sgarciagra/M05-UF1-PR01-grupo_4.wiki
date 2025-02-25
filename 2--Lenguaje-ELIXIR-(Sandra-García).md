@@ -4,7 +4,7 @@ Lenguaje escogido: **Elixir**
 __________________________________________________
 
 
-**1. HISTORIA DEL LENGUAJE**
+### **1. HISTORIA DEL LENGUAJE**
 
 **Orígenes**
 
@@ -40,7 +40,7 @@ Pero la curvatura de aprendizaje de Erlang es muy complicada. Por lo que, Elixir
 ***
 
 
-**2. CAMPO DE APLICACIÓN**
+### **2. CAMPO DE APLICACIÓN**
 
 **Campo de aplicación**
 
@@ -75,7 +75,7 @@ Permite a los desarrolladores poder crear a futuro un sinfín de aplicaciones, c
 ***
 
 
-**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
+### **3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN**
 
 **Tipado de las variables**
 
@@ -120,14 +120,14 @@ Todo el código en Elixir, se organiza en módulos con defmodule y dentro de eso
 ***
 
 
-**4. CURIOSIDADES** 
+### **4. CURIOSIDADES** 
 
 
 
 ***
 
 
-**5. IDEs**
+### **5. IDEs**
 
 **Empresas/Instituciones que están detrás Licencias de us**o 
 
@@ -137,7 +137,7 @@ Todo el código en Elixir, se organiza en módulos con defmodule y dentro de eso
 ***
 
 
-**6. FRAMEWORKS**
+### **6. FRAMEWORKS**
 
 **Empresas/Instituciones que están detrás Licencias de us**o 
 

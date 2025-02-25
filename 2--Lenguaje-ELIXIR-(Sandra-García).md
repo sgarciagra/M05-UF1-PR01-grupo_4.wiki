@@ -322,13 +322,13 @@ Ideal para: Desarrolladores avanzados que ya usan Emacs.
 **🔹 5. Vim / Neovim**
 
 Empresa: Comunidad Open Source
+
 Licencia:
 * Vim: Licencia Vim (similar a GPL, pero permite distribución sin código fuente).
 * Neovim: Apache 2.0 (100% Open Source).
 
 
 Plugins recomendados:
-
 [elixir.nvim](https://github.com/mhanberg/elixir.nvim)
 [vim-elixir](https://github.com/elixir-editors/vim-elixir)
 
@@ -339,7 +339,7 @@ Características:
 
 Ideal para: Usuarios avanzados de Vim.
 
-Conclusión: ¿Cuál elegir?
+¿Cuál elegir?
 
 
 ✅ Si buscas facilidad y productividad → VS Code con ElixirLS

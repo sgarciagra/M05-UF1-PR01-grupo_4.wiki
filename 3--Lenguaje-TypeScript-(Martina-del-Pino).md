@@ -26,7 +26,6 @@ El equipo de desarrollo de Microsoft sigue actualizando TypeScript con mejoras e
 2. Optimizaciones en el rendimiento del compilador y el editor de código.
 3. Nuevas características de tipado para hacer el lenguaje aún más seguro y expresivo.
 
-
 # CAMPO DE APLICACIÓN 
 
 TypeScript es un lenguaje versátil utilizado en múltiples áreas del desarrollo de software, principalmente en aplicaciones basadas en JavaScript. Sus principales campos de aplicación incluyen:
@@ -114,7 +113,6 @@ Es un lenguaje compilado pero de una manera diferente a lenguajes como C++ o Jav
 Empresas/Instituciones que están detrás Licencias de uso Características destacables
 
 # FRAMEWORKS 
-
 
 Un framework es un conjunto de herramientas y bibliotecas que proporciona una estructura básica para desarrollar aplicaciones de manera más rápida y eficiente, ayudando a organizar el código y facilitando tareas comunes.
 

@@ -13,24 +13,24 @@ Es un lenguaje de programación funcional creado por **José Valim (Universidad 
 Es decir, [Elixir](https://es.wikipedia.org/wiki/Elixir_(lenguaje_de_programaci%C3%B3n)) se ejecuta por encima de la máquina virtual [Erlang](https://www.erlang.org/blog/a-brief-beam-primer/), que fue originalmente diseñada para el lenguaje de código abierto Erlang desarrollado a mediados de la década de **1980 por Ericsson**, con el objetivo de abordar problemas de concurrencia y tolerancia a fallos en sistemas de telecomunicaciones. Erlang demostró su eficacia en la construcción de sistemas de tiempo real escalables de forma masiva y con requisitos de alta disponibilidad (como telecomunicaciones, banca, comercio electrónico, telefonía informática y mensajería instantánea)
 
 Las principales características del lenguaje de programación Elixir son:
+> 
+* Está basado en los lenguajes de programación Erlang y Ruby.
 
-> * Está basado en los lenguajes de programación Erlang y Ruby.
+* Su sintaxis es **fácil de entender**.
 
-> * Su sintaxis es **fácil de entender**.
+* Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
 
-> * Puede utilizarse libremente para cualquier proyecto, independientemente de su propósito.
+* Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
 
-> * Es un lenguaje **funcional** (sus funciones son puras y los valores inmutables).
+* Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
 
-> * Es un lenguaje **distribuido** (Beam está pensado para trabajar en redes y poder distribuir el software y la carga a través de los distintos nodos que la forman).
+* Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
 
-> * Es un lenguaje **concurrente** (no requiere de un orden para su ejecución).
+* Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
 
-> * Es un lenguaje **resiliente** (gran resistencia a fallos y errores, garantizando un alto nivel de disponibilidad).
+* Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
 
-> * Es un lenguaje **rápido** al ejecutarse en Beam y aprovechar todos los núcleos de procesamiento que se encuentren disponibles.
-
-> * Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
+* Trabaja con **tipado dinámico** (no hay que declarar y mantener los tipos de variables para cada operación).
 
 
 

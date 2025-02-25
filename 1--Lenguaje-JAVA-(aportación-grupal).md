@@ -24,8 +24,7 @@ Campo de aplicación con ejemplos reales
 
 ***
 
-
-
+[**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** ](**3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** )
 **3. TIPADO DE VARIABLES / ENTORNO DE EJECUCIÓN** 
 | Desarrolla: **Martina del Pino**
 
@@ -39,7 +38,7 @@ En Java, las variables son contenedores que almacenan y manipulan datos dentro d
 
 Las variables en Java tienen un tamaño definido según su tipo, lo que significa que la cantidad de memoria asignada a ellas no cambia. Sin embargo, el valor almacenado en una variable sí puede modificarse después de su inicialización.
 
-**Declaración e Inicialización de Variables **
+**Declaración e Inicialización de Variables**
 Para declarar una variable en Java, se necesita especificar:
 1. El tipo de dato que almacenará.
 2. El nombre de la variable.

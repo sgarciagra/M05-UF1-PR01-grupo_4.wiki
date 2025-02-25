@@ -272,6 +272,7 @@ Ideal para: Programadores de Elixir de todos los niveles.
 **🔹 2. IntelliJ IDEA con el plugin de Elixir**
 
 Empresa: JetBrains
+
 Licencia:
 * Community Edition: Apache 2.0 (Open-source y gratuita).
 * Ultimate Edition: Licencia propietaria de pago.

@@ -33,13 +33,13 @@ Tipado de las variables, paradigmas en los que enmarca, ejecución: compilado/in
 
 En Java, las variables son contenedores que almacenan y manipulan datos dentro de un programa. Cada variable tiene un tipo de dato específico y solo puede almacenar valores de ese tipo, lo que hace que Java sea un lenguaje de tipado estático y fuerte. Esto significa que los tipos de datos se verifican en tiempo de compilación, evitando errores por incompatibilidades y mejorando la seguridad del código.
 
-### Java maneja dos categorías principales de tipos de datos:
+**Java maneja dos categorías principales de tipos de datos:**
 1. Tipos de datos primitivos: incluyen números enteros (int), números decimales (double), valores booleanos (boolean), caracteres (char), entre otros.
 2. Tipos de datos complejos (referenciados): incluyen objetos y estructuras más avanzadas como String, arreglos (Array), y clases personalizadas.
 
 Las variables en Java tienen un tamaño definido según su tipo, lo que significa que la cantidad de memoria asignada a ellas no cambia. Sin embargo, el valor almacenado en una variable sí puede modificarse después de su inicialización.
 
-## Declaración e Inicialización de Variables 
+**Declaración e Inicialización de Variables **
 Para declarar una variable en Java, se necesita especificar:
 1. El tipo de dato que almacenará.
 2. El nombre de la variable.

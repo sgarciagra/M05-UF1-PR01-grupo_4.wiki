@@ -1,5 +1,5 @@
 Autor: Grupo 4 
-* Eva Fioen (usuario:      )
+* Eva Fioen (usuario: EvaFioen)
 * Martina del Pino (usuario: Martina-dP)
 * Sandra Garcia Grancha (usuario: sgarciagra)
 _________________________________________________________

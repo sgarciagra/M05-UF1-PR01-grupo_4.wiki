@@ -8,7 +8,28 @@ _________________________________________________________
 ## **1. HISTORIA DEL LENGUAJE** 
 | Desarrolla: **Eva Fioen**
 
-Historia del lenguaje (orígenes, versiones, visión de futuro)
+Hoy en día Java es uno de los lenguajes de programación mas populares y solicitados del mundo, el motivo es que es un lenguaje robusto, que aporta seguridad, portabilidad. Un gran ecosistema de bibliotecas y frameworks, es orientado a frameworks.
+
+James Gosling que es conocido como el creador del lenguaje de programación Java empezó a trabajar en Sun Microsystems en 1984. Sun Microsystems estaba intentando desarrollar un entorno o un lenguaje que permitiera el desarrollo de electrodomésticos inteligentes de nueva generación. El equipo the Green Project que fue liderado por James Gosling considero utilizar C++ pero lo descartaron por una serie de problemas. Gosling intentó solventar las problemas pero no logró y se dispuso crear un lenguaje completamente nuevo al que llamó Oak y este lenguaje con el tiempo acabaría evolucionado en Java en 1995 porque el nombre ya se había registrado.
+
+A principios de 1996 Sun Microsystems lanzó la primer implementación publica de Java 1.0. Ese mismo año, Sun y Netscape firmaron un acuerdo que permitió ejecutar applets de Java en Netscape Navigator, popularizándolo en la web. En el acuerdo incluyo el uso de Java  como una de las tecnologías principales en el desarrollo web en la plataforma de Netscape. Esto ayudo a establece Java como una tecnología clave para la web, promoviendo su adopción entre los desarrolladores y contribuyendo al crecimiento de la plataforma de Java. El 20 de abril 2009 se inicia el proceso de compra de Sun Microsystems por parte de Oracle.
+
+**Algunas características** que hicieron a Java atractivo para los programadores de la época y que incluso a día de hoy siguen siendo fundamentales serian:
+
+- La utilización del paradigma de programación orientado a objetos.
+- El poder ejecutar con el mismo código todos nuestros programas en diferentes plataformas y sistemas operativos que esto   en aquella época era algo impensable.
+- El hecho de tener soporte de red informática integrado.
+- Fácil de aprender y utilizar que en aquella época que los programadores usaban C y C++.
+
+**Versiones de Java mas importantes:**
+
+Java 1.0  - 1996: Primera versión. Introdujo JVM y inclusión del estándar de JavaBeans y el API de JDBC
+Java 1.2 - 1998: Llegada del framework de Collections y el API de Swing 
+Java 5  -  2004: Incorporó genericos y las anotaciones. Implementa una forma de agregar metadatos al código fuente.
+Java 8  -  2014: Se implementan las expresiones lamba y la API de Streams. 
+Java 17  -  2021: Trajo clases selladas, que limitan la herencia y permiten mayor control sobre la estructura de clases.
+Java 21  -  2023: llegó con template strings, que permiten la creación de cadenas con plantillas.
+
 
 
 

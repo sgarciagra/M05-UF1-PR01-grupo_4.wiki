@@ -23,12 +23,12 @@ A principios de 1996 Sun Microsystems lanzó la primer implementación publica d
 
 ### **Versiones de Java mas importantes:**
 
-Java 1.0  - 1996: Primera versión. Introdujo JVM y inclusión del estándar de JavaBeans y el API de JDBC.
-Java 1.2 - 1998: Llegada del framework de Collections y el API de Swing.
-Java 5  -  2004: Incorporó genericos y las anotaciones. Implementa una forma de agregar metadatos al código fuente.
-Java 8  -  2014: Se implementan las expresiones lamba y la API de Streams. 
-Java 17  -  2021: Trajo clases selladas, que limitan la herencia y permiten mayor control sobre la estructura de clases.
-Java 21  -  2023: llegó con template strings, que permiten la creación de cadenas con plantillas.
+* Java 1.0  - 1996: Primera versión. Introdujo JVM y inclusión del estándar de JavaBeans y el API de JDBC.
+* Java 1.2 - 1998: Llegada del framework de Collections y el API de Swing.
+* Java 5  -  2004: Incorporó genericos y las anotaciones. Implementa una forma de agregar metadatos al código fuente.
+* Java 8  -  2014: Se implementan las expresiones lamba y la API de Streams. 
+* Java 17  -  2021: Trajo clases selladas, que limitan la herencia y permiten mayor control sobre la estructura de clases.
+* Java 21  -  2023: llegó con template strings, que permiten la creación de cadenas con plantillas.
 
 
 

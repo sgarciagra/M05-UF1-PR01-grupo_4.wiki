@@ -30,8 +30,8 @@ A principios de 1996 Sun Microsystems lanzó la primer implementación publica d
 * Java 17  -  2021: Trajo clases selladas, que limitan la herencia y permiten mayor control sobre la estructura de clases.
 * Java 21  -  2023: llegó con template strings, que permiten la creación de cadenas con plantillas.
 
-
-
+**Visión de futuro**
+Java mejora la concurrencia, optimiza el Garbage Collection y expande la programación funcional. Su modularización y compatibilidad con Docker y Kubernetes lo adaptan a entornos cloud-native. Mantiene actualizaciones frecuentes y versiones LTS para estabilidad e innovación.
 
 ***
 

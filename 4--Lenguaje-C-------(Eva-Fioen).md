@@ -4,9 +4,7 @@ Lenguaje escogido: **C++**
 
 # **1. HISTORIA DEL LENGUAJE**
 
-El lenguaje de programación C++ fue concebido en 1979 por Bjarne Stroustrup, quien se encontraba desempeñando sus funciones en los laboratorios Bell de AT&T. El propósito inicial de su creación era extender el lenguaje de programación C, incorporando mecanismos que permitieran la manipulación de objetos. De esta manera, se buscó combinar la eficiencia de C con las ventajas que ofrece la programación orientada a objetos. Originalmente denominado «C con clases», este lenguaje incorporaba clases y objetos como su principal innovación.En 1983, se renombró como C++, siguiendo la convención de C en la que «++» representa el operador de incremento, sugiriendo así una evolución del lenguaje.
-
-Desde su concepción, C++ ha sido considerado un lenguaje híbrido, ya que permite tanto la programación estructurada como la programación orientada a objetos. Más adelante, se añadieron facilidades de programación genérica que enriquecieron aún más sus capacidades.Como resultado, C++ se consolidó como un lenguaje multiparadigma, capaz de trabajar tanto en alto nivel como en bajo nivel, lo que lo hace adecuado para una amplia variedad de aplicaciones.
+El lenguaje de programación C++ fue concebido en 1979 por Bjarne Stroustrup, quien se encontraba desempeñando sus funciones en los laboratorios Bell de AT&T. El propósito inicial de su creación era extender el lenguaje de programación C, incorporando mecanismos que permitieran la manipulación de objetos. De esta manera, se buscó combinar la eficiencia de C con las ventajas que ofrece la programación orientada a objetos. Originalmente denominado «C con clases», este lenguaje incorporaba clases y objetos como su principal innovación.En 1983, se renombró como C++, siguiendo la convención de C en la que «++» representa el operador de incremento, sugiriendo así una evolución del lenguaje. Desde su concepción, C++ ha sido considerado un lenguaje híbrido, ya que permite tanto la programación estructurada como la programación orientada a objetos. Más adelante, se añadieron facilidades de programación genérica que enriquecieron aún más sus capacidades. 
 
 En 1985, Stroustrup publicó el primer libro sobre C++, lo que ayudó a su popularización. Esta versión inicial incorporaba clases, herencia, sobrecarga de operadores y funciones.A medida que el lenguaje evolucionaba, en 1990 empresas como Borland lanzaron compiladores como Turbo C++, facilitando su adopción. De manera paralela, el comité ANSI inició el proceso de estandarización del lenguaje, lo que resultó en la promulgación del primer estándar oficial en 1998 bajo la norma ISO/IEC 14882:1998, la cual incorporó la Standard Template Library (STL), una colección de estructuras de datos y algoritmos genéricos.
 
@@ -21,6 +19,21 @@ El futuro de C++ se centra en optimizar su rendimiento, seguridad y facilidad de
 Asimismo, se introducirán mejoras en std::async y std::atomic, junto con nuevos modelos de ejecución para optimizar el procesamiento paralelo.Por otro lado, se trabaja en simplificar el lenguaje, eliminando características heredadas y adoptando una sintaxis más intuitiva.En lo que respecta al hardware moderno, se busca optimizar el uso de GPU, SIMD y computación paralela.
 
 # **2. CAMPO DE APLICACIÓN**
+
+
+
+El lenguaje de programación C++ es una de las herramientas más utilizadas en el desarrollo de software de alto rendimiento, particularmente en áreas donde la eficiencia y el control sobre los recursos son fundamentales.Su versatilidad implica que puede ser aplicado en diversos campos, incluyendo sistemas operativos, software embebido, desarrollo de videojuegos, finanzas, navegadores web, inteligencia artificial y sistemas en tiempo real. La capacidad de gestionar procesos complejos y aprovechar al máximo los recursos de memoria ha convertido a C++ en una herramienta fundamental para aplicaciones.
+
+**Ejemplos reales**
+
+
+* Videojuegos: Programas como Unreal Engine y juegos como Doom, Counter-Strike y The Witcher 3 usan el lenguaje de programación C++.
+* Sistemas operativos: Windows, macOS y Linux incorporan componentes desarrollados en el lenguaje de programación C++
+* Software embebido: Se usa en medicina, coches (Tesla) y proyectos aeroespaciales (NASA).
+* Finanzas y trading: Plataformas como NASDAQ y Bloomberg utilizan C++ para operaciones de alta frecuencia.
+* Navegadores web: Los motores de renderizado de Chrome, Firefox y Safari usan C++.
+* Inteligencia artificial y procesamiento de datos: Frameworks como TensorFlow y OpenCV integran componentes en C++.
+
 
 # **3. TIPADO DE LAS VARIABLES Y PARADIGMAS**
 

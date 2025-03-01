@@ -39,7 +39,16 @@ Java mejora la concurrencia, optimiza el Garbage Collection y expande la program
 ## **2. CAMPO DE APLICACIÓN** 
 | Desarrolla: **Eva Fioen**
 
-Campo de aplicación con ejemplos reales
+Java es un lenguaje universal utilizado por cientos de miles de empresas. Este lenguaje funciona en todas las plataformas. Algunos sectores donde Java tiene un papel crucial a día de hoy seria banca y finanzas, aplicaciones empresariales, desarrollo móvil en sistemas Android, desarrollo web, sistemas embebidos y cloud computing, telecomunicaciones, e-commerce, IOT.
+
+### **Ejemplos reales:**
+
+* Desarrollo Web: Amazon, Netflix, LinkedIn
+* Desarrollo Móvil en sistemas Android: WhatsApp, Spotify
+* Aplicaciones empresariales: SAP, Salesforce
+* Aplicaciones Financieras y Bancarias: Citibank, Visa y Mastercard
+* Sistemas embebidos: Tarjetas SIM y tarjetas de crédito con chip
+* Proyectos cancelados: Project Kenai, plataforma de desarrollo conjunta hecha por Sun Microsystems en Java. Cerrada en 2010 después de que Oracle comprara Sun, sus funciones se integraron en otros servicios.
 
 
 

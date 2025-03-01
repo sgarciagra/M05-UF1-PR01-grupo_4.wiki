@@ -1,0 +1,45 @@
+Autor: Eva Fioen
+
+Lenguaje escogido: **C++**
+
+# **1. HISTORIA DEL LENGUAJE**
+
+El lenguaje de programación C++ fue concebido en 1979 por Bjarne Stroustrup, quien se encontraba desempeñando sus funciones en los laboratorios Bell de AT&T. El propósito inicial de su creación era extender el lenguaje de programación C, incorporando mecanismos que permitieran la manipulación de objetos. De esta manera, se buscó combinar la eficiencia de C con las ventajas que ofrece la programación orientada a objetos. Originalmente denominado «C con clases», este lenguaje incorporaba clases y objetos como su principal innovación.En 1983, se renombró como C++, siguiendo la convención de C en la que «++» representa el operador de incremento, sugiriendo así una evolución del lenguaje.
+
+Desde su concepción, C++ ha sido considerado un lenguaje híbrido, ya que permite tanto la programación estructurada como la programación orientada a objetos. Más adelante, se añadieron facilidades de programación genérica que enriquecieron aún más sus capacidades.Como resultado, C++ se consolidó como un lenguaje multiparadigma, capaz de trabajar tanto en alto nivel como en bajo nivel, lo que lo hace adecuado para una amplia variedad de aplicaciones.
+
+En 1985, Stroustrup publicó el primer libro sobre C++, lo que ayudó a su popularización. Esta versión inicial incorporaba clases, herencia, sobrecarga de operadores y funciones.A medida que el lenguaje evolucionaba, en 1990 empresas como Borland lanzaron compiladores como Turbo C++, facilitando su adopción. De manera paralela, el comité ANSI inició el proceso de estandarización del lenguaje, lo que resultó en la promulgación del primer estándar oficial en 1998 bajo la norma ISO/IEC 14882:1998, la cual incorporó la Standard Template Library (STL), una colección de estructuras de datos y algoritmos genéricos.
+
+### **Versiones de C++ mas importantes:**
+
+El lenguaje de programación C++ fue objeto de un proceso de estandarización por primera vez en 1998. Posteriormente, en 2011, se introdujeron mejoras significativas, entre las que cabe mencionar las funciones auto, nullptr, lambdas y unique_ptr. En 2014, se realizaron mejoras en expresiones lambda y std::make_unique. En 2017, se introdujeron std::optional, std::variant y mejoras en estructuras de datos.
+En la versión C++20 se agregaron módulos, coroutines y concepts para una programación más eficiente. En la versión C++23 se realizaron mejoras en ranges, std::expected y se proporcionó un mayor soporte de concurrencia.
+
+### **Visión de futuro: **
+
+El futuro de C++ se centra en optimizar su rendimiento, seguridad y facilidad de uso mediante diversas optimizaciones.En primer lugar, se pretende potenciar la modularidad mediante la incorporación de módulos que reemplacen a #include y agilicen el proceso de compilación.Asimismo, se están desarrollando alternativas a los punteros crudos y nuevas herramientas para evitar errores comunes en la gestión de memoria.
+Asimismo, se introducirán mejoras en std::async y std::atomic, junto con nuevos modelos de ejecución para optimizar el procesamiento paralelo.Por otro lado, se trabaja en simplificar el lenguaje, eliminando características heredadas y adoptando una sintaxis más intuitiva.En lo que respecta al hardware moderno, se busca optimizar el uso de GPU, SIMD y computación paralela.
+
+# **2. CAMPO DE APLICACIÓN**
+
+# **3. TIPADO DE LAS VARIABLES Y PARADIGMAS**
+
+# **4. CURIOSIDADES**
+
+# **5. IDEs**
+
+# **6. FRAMEWORKS**
+
+# **7. EMPRESA**
+
+# **8. LICENCIAS DE USO**
+
+# **9. CARACTERISTICAS DESTACABLES**
+
+
+* Su sintaxis es heredada del lenguaje C.
+* Programa orientada a objetos
+* Permite la agrupación de instrucciones
+* Es portátil y tiene gran número de compiladores en diferentes plataformas y sistemas operativos.
+* Permite la separación de un programa en módulos que admiten compilacón independiente.
+* Es un lenguaje de alto nivel.

@@ -13,7 +13,7 @@ En 1985, Stroustrup publicó el primer libro sobre C++, lo que ayudó a su popul
 El lenguaje de programación C++ fue objeto de un proceso de estandarización por primera vez en 1998. Posteriormente, en 2011, se introdujeron mejoras significativas, entre las que cabe mencionar las funciones auto, nullptr, lambdas y unique_ptr. En 2014, se realizaron mejoras en expresiones lambda y std::make_unique. En 2017, se introdujeron std::optional, std::variant y mejoras en estructuras de datos.
 En la versión C++20 se agregaron módulos, coroutines y concepts para una programación más eficiente. En la versión C++23 se realizaron mejoras en ranges, std::expected y se proporcionó un mayor soporte de concurrencia.
 
-### **Visión de futuro: **
+### **Visión de futuro:**
 
 El futuro de C++ se centra en optimizar su rendimiento, seguridad y facilidad de uso mediante diversas optimizaciones.En primer lugar, se pretende potenciar la modularidad mediante la incorporación de módulos que reemplacen a #include y agilicen el proceso de compilación.Asimismo, se están desarrollando alternativas a los punteros crudos y nuevas herramientas para evitar errores comunes en la gestión de memoria.
 Asimismo, se introducirán mejoras en std::async y std::atomic, junto con nuevos modelos de ejecución para optimizar el procesamiento paralelo.Por otro lado, se trabaja en simplificar el lenguaje, eliminando características heredadas y adoptando una sintaxis más intuitiva.En lo que respecta al hardware moderno, se busca optimizar el uso de GPU, SIMD y computación paralela.

@@ -14,7 +14,7 @@ James Gosling que es conocido como el creador del lenguaje de programación Java
 
 A principios de 1996 Sun Microsystems lanzó la primer implementación publica de Java 1.0. Ese mismo año, Sun y Netscape firmaron un acuerdo que permitió ejecutar applets de Java en Netscape Navigator, popularizándolo en la web. En el acuerdo incluyo el uso de Java  como una de las tecnologías principales en el desarrollo web en la plataforma de Netscape. Esto ayudo a establece Java como una tecnología clave para la web, promoviendo su adopción entre los desarrolladores y contribuyendo al crecimiento de la plataforma de Java. El 20 de abril 2009 se inicia el proceso de compra de Sun Microsystems por parte de Oracle.
 
-# **Algunas características** que hicieron a Java atractivo para los programadores de la época y que incluso a día de hoy siguen siendo fundamentales serian:
+**Algunas características** que hicieron a Java atractivo para los programadores de la época y que incluso a día de hoy siguen siendo fundamentales serian:
 
 - La utilización del paradigma de programación orientado a objetos.
 - El poder ejecutar con el mismo código todos nuestros programas en diferentes plataformas y sistemas operativos que esto   en aquella época era algo impensable.

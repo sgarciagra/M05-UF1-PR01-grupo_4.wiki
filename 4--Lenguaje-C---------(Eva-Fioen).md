@@ -76,6 +76,18 @@ La Standard Template Library (STL) de C++ es un librería que contiene clases y 
 
 # **5. IDEs**
 
+En el ámbito del desarrollo de software, se observa la existencia de diversos IDEs populares para C++, cada uno diseñado para adaptarse a diferentes necesidades de desarrollo.
+
+**Visual Studio**, desarrollado por Microsoft, es uno de los IDEs más completos y utilizados, especialmente en Windows. Con una licencia propietaria, ofrece una versión gratuita llamada Visual Studio Community. Sus características destacables incluyen IntelliSense (autocompletado de código), un potente depurador, integración con Git y soporte para CMake, lo que lo convierte en una opción ideal para proyectos grandes y complejos.
+
+**CLion**, desarrollado por JetBrains, se distingue por su capacidad de refactorización, autocompletado avanzado y depuración eficiente. Con licencia propietaria, CLion ofrece una versión de prueba gratuita y es compatible con los sistemas operativos Windows, macOS y Linux. Es compatible con CMake y Makefiles, y con herramientas de control de versiones como Git y Mercurial.
+
+**Eclipse CDT**, creado por la Eclipse Foundation, es otro IDE multiplataforma con licencia de código abierto (EPL). Tiene un entorno muy configurable, ideal para proyectos grandes y trabajo en equipo. Tiene soporte para CMake y Make, autocompletado de código y depuración avanzada. Se puede extender con plugins para personalizarlo. Es compatible con Windows, macOS y Linux.
+
+**Code::Blocks** es una opción sobresaliente para un entorno de desarrollo integrado ligero y configurable. Este software, desarrollado por la comunidad de código abierto bajo la licencia GPL, es notablemente compatible. Funciona en Windows, macOS y Linux.Tiene herramientas para depurar y soporte para CMake y Makefiles, lo que lo hace perfecto para proyectos medianos.
+
+**Xcode**, de Apple, es el IDE oficial para los sistemas operativos macOS e iOS. Con una licencia propietaria, este entorno de desarrollo integrado está diseñado para desarrolladores de Apple, aunque también soporta el lenguaje de programación C++. Se usa sobre todo para los lenguajes Swift y Objective-C. Tiene herramientas de análisis de rendimiento, depuración avanzada y integración con Git.
+
 # **6. FRAMEWORKS**
 
 Los frameworks, también llamados marcos de trabajo, son un conjunto de componentes de software que se utilizan para crear la estructura base de un software o aplicación.

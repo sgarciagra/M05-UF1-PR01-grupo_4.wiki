@@ -78,16 +78,21 @@ La Standard Template Library (STL) de C++ es un librería que contiene clases y 
 
 # **6. FRAMEWORKS**
 
-# **7. EMPRESA**
+Los frameworks, también llamados marcos de trabajo, son un conjunto de componentes de software que se utilizan para crear la estructura base de un software o aplicación.
 
-# **8. LICENCIAS DE USO**
+1. 1. Qt 
+Es un framework de desarrollo de aplicaciones multiplataforma. Algunas de las aplicaciones mas conocidas desarrolladas con Qt son KDE, Opera, Spotify, Teamviewer y Skype. Qt fue desarrollado originalmente por la empresa noruega Trolltech en 1995. En 2008, Nokia adquirió la tecnología, y en 2012, la empresa finlandesa Digia tomó el control. Actualmente, su desarrollo continúa a través del Proyecto Qt, con soporte tanto para código abierto como para licencias comerciales. 
 
-# **9. CARACTERISTICAS DESTACABLES**
+Tiene una doble licencia:
+* Código abierto (GPL/LGPL) para proyectos gratuitos.
+* Comercial, con soporte y opciones avanzadas.
 
+2. OpenFrameworks
 
-* Su sintaxis es heredada del lenguaje C.
-* Programa orientada a objetos
-* Permite la agrupación de instrucciones
-* Es portátil y tiene gran número de compiladores en diferentes plataformas y sistemas operativos.
-* Permite la separación de un programa en módulos que admiten compilacón independiente.
-* Es un lenguaje de alto nivel.
+OpenFrameworks es un framework de código abierto creado en 2005 por **Zach Lieberman y un grupo de desarrolladores**. Está diseñado para hacer arte digital, visualización de datos, instalaciones interactivas y proyectos multimedia. Se distribuye bajo la **licencia MIT**, lo que permite su uso en proyectos comerciales y no comerciales. **Es multiplataforma** compatible con Windows, macOS, Linux, iOS y Android. Además, es **flexible**, permitiendo el uso de entornos como XCode, Visual Studio, Eclipse y Code::Blocks.
+
+3. Abseil
+
+Abseil es un framework de código abierto **creado por Google** que complementa y mejora la biblioteca estándar de C++. Diseñado para facilitar el desarrollo de aplicaciones robustas y seguras, proporciona piezas de código que faltan en la librería estándar de C++.Se distribuye bajo la **licencia Apache 2.0**, lo que permite su uso en proyectos comerciales y no comerciales.
+
+Es un framework **robusto y seguro**, probado en producción por Google. Está diseñado para **complementar la biblioteca estándar de C++** al proporcionar funciones adicionales que pueden faltar en esta. Además, sigue las guías de estilo de C++ de Google, asegurando un código coherente y optimizado.

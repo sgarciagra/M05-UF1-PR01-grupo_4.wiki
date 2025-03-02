@@ -72,6 +72,8 @@ También admite programación orientada a objetos (POO), organizando el código 
 
 # **4. CURIOSIDADES**
 
+La Standard Template Library (STL) de C++ es un librería que contiene clases y funciones para trabajar con datos y algoritmos comunes. Fue creada por Alexander Stepanov e incluida en el estándar C++ en 1998. Antes de eso, C++ no tenia una biblioteca estándar completa, los programadores debían crear sus propias estructuras y algoritmos.
+
 # **5. IDEs**
 
 # **6. FRAMEWORKS**

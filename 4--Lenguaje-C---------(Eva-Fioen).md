@@ -4,9 +4,9 @@ Lenguaje escogido: **C++**
 
 # **1. HISTORIA DEL LENGUAJE**
 
-El lenguaje de programación C++ fue concebido en 1979 por Bjarne Stroustrup, quien se encontraba desempeñando sus funciones en los laboratorios Bell de AT&T. El propósito inicial de su creación era extender el lenguaje de programación C, incorporando mecanismos que permitieran la manipulación de objetos. De esta manera, se buscó combinar la eficiencia de C con las ventajas que ofrece la programación orientada a objetos. Originalmente denominado «C con clases», este lenguaje incorporaba clases y objetos como su principal innovación.En 1983, se renombró como C++, siguiendo la convención de C en la que «++» representa el operador de incremento, sugiriendo así una evolución del lenguaje. Desde su concepción, C++ ha sido considerado un lenguaje híbrido, ya que permite tanto la programación estructurada como la programación orientada a objetos. Más adelante, se añadieron facilidades de programación genérica que enriquecieron aún más sus capacidades. 
+El lenguaje de programación C++ fue concebido en 1979 por Bjarne Stroustrup, quien se encontraba desempeñando sus funciones en los laboratorios Bell de AT&T. El propósito inicial de su creación era extender el lenguaje de programación C, incorporando mecanismos que permitieran la manipulación de objetos. De esta manera, se buscó combinar la eficiencia de C con las ventajas que ofrece la programación orientada a objetos. Originalmente denominado «C con clases», este lenguaje incorporaba clases y objetos como su principal innovación. En 1983, se renombró como C++, siguiendo la convención de C en la que «++» representa el operador de incremento, sugiriendo así una evolución del lenguaje. 
 
-En 1985, Stroustrup publicó el primer libro sobre C++, lo que ayudó a su popularización. Esta versión inicial incorporaba clases, herencia, sobrecarga de operadores y funciones.A medida que el lenguaje evolucionaba, en 1990 empresas como Borland lanzaron compiladores como Turbo C++, facilitando su adopción. De manera paralela, el comité ANSI inició el proceso de estandarización del lenguaje, lo que resultó en la promulgación del primer estándar oficial en 1998 bajo la norma ISO/IEC 14882:1998, la cual incorporó la Standard Template Library (STL), una colección de estructuras de datos y algoritmos genéricos.
+En 1985, Stroustrup publicó el primer libro sobre C++, lo que ayudó a su popularización. Esta versión inicial incorporaba clases, herencia, sobrecarga de operadores y funciones.A medida que el lenguaje evolucionaba, en 1990 empresas como Borland lanzaron compiladores como Turbo C++, facilitando su adopción. De manera paralela, el comité ANSI inició el proceso de estandarización del lenguaje, lo que resultó en la promulgación del primer estándar oficial en 1998 bajo la norma ISO/IEC 14882:1998.
 
 ### **Versiones de C++ mas importantes:**
 
@@ -64,7 +64,7 @@ C++ es un lenguaje de tipado estático y fuerte, lo que significa que el tipo de
 
 * Estructuras (struct): Permiten almacenar múltiples tipos de datos en una misma unidad.
 
-**### Paradigmas**
+### **Paradigmas**
 
 C++ es un lenguaje multiparadigma, combinando programación imperativa, orientada a objetos, genérica y funcional. Su enfoque principal es imperativo, donde el programa ejecuta instrucciones secuenciales que modifican el estado del sistema.
 

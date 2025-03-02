@@ -80,7 +80,8 @@ La Standard Template Library (STL) de C++ es un librería que contiene clases y 
 
 Los frameworks, también llamados marcos de trabajo, son un conjunto de componentes de software que se utilizan para crear la estructura base de un software o aplicación.
 
-**1. Qt **
+**1. Qt**
+
 Es un framework de desarrollo de aplicaciones multiplataforma. Algunas de las aplicaciones mas conocidas desarrolladas con Qt son KDE, Opera, Spotify, Teamviewer y Skype. Qt fue desarrollado originalmente por la empresa noruega **Trolltech en 1995**. En **2008, Nokia **adquirió la tecnología, y en **2012**, la empresa finlandesa **Digia** tomó el control. Actualmente, su desarrollo continúa a través del Proyecto Qt, con soporte tanto para código abierto como para licencias comerciales. 
 
 Tiene una **doble licencia:**

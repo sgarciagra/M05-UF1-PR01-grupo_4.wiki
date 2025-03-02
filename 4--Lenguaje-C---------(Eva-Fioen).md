@@ -43,7 +43,7 @@ C++ es un lenguaje de tipado estático y fuerte, lo que significa que el tipo de
 * No pueden comenzar con un número.
 * No deben iniciar con mayúsculas.
 
-1. Tipos primitivos:
+**1. Tipos primitivos:**
 
 * char - carácter o entero pequeño
 * short - entero corto
@@ -54,15 +54,21 @@ C++ es un lenguaje de tipado estático y fuerte, lo que significa que el tipo de
 * double - de punto flotante de doble precisión
 * long double - long de punto flotante de doble precisción
 
-2. Tipos enumerados
+**2. Tipos enumerados**
 
 * enum - Los tipos enumerados son un mecanismo usado en C++ que nos permite agrupar constantes simbólicas.
 
-3. Tipos complejos
+**3. Tipos complejos**
 
 * Arrays (Matrices): Colecciones de datos del mismo tipo. Son estructuras estáticas, lo que significa que su tamaño no cambia en tiempo de ejecución.
 
 * Estructuras (struct): Permiten almacenar múltiples tipos de datos en una misma unidad.
+
+**### Paradigmas**
+
+C++ es un lenguaje multiparadigma, combinando programación imperativa, orientada a objetos, genérica y funcional. Su enfoque principal es imperativo, donde el programa ejecuta instrucciones secuenciales que modifican el estado del sistema.
+
+También admite programación orientada a objetos (POO), organizando el código en clases y objetos para mejorar la reutilización y mantenimiento. La programación genérica permite escribir código flexible mediante plantillas, mientras que la programación funcional introduce expresiones lambda y funciones de orden superior.
 
 # **4. CURIOSIDADES**
 

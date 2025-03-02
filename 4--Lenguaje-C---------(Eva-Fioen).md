@@ -37,6 +37,33 @@ El lenguaje de programación C++ es una de las herramientas más utilizadas en e
 
 # **3. TIPADO DE LAS VARIABLES Y PARADIGMAS**
 
+C++ es un lenguaje de tipado estático y fuerte, lo que significa que el tipo de una variable se define en tiempo de compilación y no puede cambiar durante la ejecución. Al programar en C++, es necesario declarar el tipo de dato que almacenará una variable al momento de definirla. Esto permite un mejor control de la memoria y evita errores en la manipulación de datos, pero también puede generar problemas si se intenta asignar un valor incompatible con el tipo declarado. En C++, existen diversas reglas para nombrarlas correctamente:
+
+* Solo pueden contener letras y números.
+* No pueden comenzar con un número.
+* No deben iniciar con mayúsculas.
+
+1. Tipos primitivos:
+
+* char - carácter o entero pequeño
+* short - entero corto
+* int - entero 
+* long - entero largo
+* bool - booleano (true o false)
+* float - número de punto flotante
+* double - de punto flotante de doble precisión
+* long double - long de punto flotante de doble precisción
+
+2. Tipos enumerados
+
+* enum - Los tipos enumerados son un mecanismo usado en C++ que nos permite agrupar constantes simbólicas.
+
+3. Tipos complejos
+
+* Arrays (Matrices): Colecciones de datos del mismo tipo. Son estructuras estáticas, lo que significa que su tamaño no cambia en tiempo de ejecución.
+
+* Estructuras (struct): Permiten almacenar múltiples tipos de datos en una misma unidad.
+
 # **4. CURIOSIDADES**
 
 # **5. IDEs**

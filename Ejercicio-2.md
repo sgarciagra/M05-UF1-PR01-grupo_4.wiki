@@ -27,7 +27,7 @@ Solo para coordinarnos de cara al ejercicio 2:
 
 12- Chat o mensajería interna: La aplicación debe incluir un sistema de mensajería entre alumnos e instructores para resolver dudas antes y después de las clases.
 
-
+13- Se debe de poder registrar y tener un inicio de sesión, tanto como alumnos e instructores.
 
 **2- REPARTICIÓN DE ROLES:**
 

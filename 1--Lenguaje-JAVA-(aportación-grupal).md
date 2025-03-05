@@ -114,7 +114,31 @@ Para mejorar el rendimiento, la JVM utiliza técnicas como la compilación Just-
 | Desarrolla: **Martina del Pino**
 
 
-....
+### El misterio detrás del nombre y logo de Java 
+Antes de llamarse Java, este lenguaje se conocía como Oak (roble), pero tuvo que cambiar de nombre. Existen varias teorías sobre el origen de "Java", aunque ninguna ha sido confirmada oficialmente:
+* Podría derivar de las iniciales de sus creadores: James Gosling, Arthur Van Hoff y Andy Bechtolsheim (JAVA).
+* Se dice que proviene de un tipo de café que los desarrolladores solían beber.
+* Algunos creen que es un acrónimo de "Just Another Vague Acronym" (Solo Otro Acrónimo Vago).
+
+El famoso logo de la taza de café también tiene su historia. Se dice que la idea surgió porque los creadores del lenguaje solían reunirse en una cafetería local, donde posiblemente también nació el concepto de su diseño multiplataforma.
+
+### El objetivo original de Java: "Escríbelo una vez, ejecútalo en cualquier sitio" 
+El principal objetivo de Java al ser creado era diseñar un lenguaje de programación similar a C++ en estructura y sintaxis, pero con una gran diferencia: ser fuertemente orientado a objetos y contar con una máquina virtual propia. Esto permitió que, bajo el principio "Write Once, Run Anywhere" (Escríbelo una vez, ejecútalo en cualquier sitio), el código pudiera ejecutarse en cualquier plataforma sin modificaciones, independientemente de la arquitectura del sistema. ¡Una verdadera revolución en su momento! 
+
+### Java: un lenguaje universal con diversas plataformas y distribuciones
+Java, al ser un lenguaje universal, se divide en varias plataformas según las necesidades de los usuarios y desarrolladores. Estas plataformas son:
+* Java SE: para aplicaciones de escritorio y applets.
+* Java EE: para aplicaciones web y empresariales.
+* Java ME: para dispositivos embebidos, como Blu-ray players y teléfonos básicos.
+Además, para utilizar Java existen tres distribuciones básicas:
+* Java Developer Kit (JDK): dirigido a programadores, incluye todo lo necesario para desarrollar y desplegar aplicaciones de servidor (compiladores, documentación y ejemplos).
+* Java Runtime Environment (JRE): para usuarios finales, contiene lo mínimo para ejecutar programas Java.
+* Server JRE: optimizado para servidores, incluye compiladores y documentación, pero elimina ejemplos y el plugin de applets Web.
+
+### Java y JavaScript: ¿primos lejanos? 
+A pesar de su nombre similar, Java y JavaScript son lenguajes totalmente diferentes. JavaScript recibió su nombre por razones de marketing, aprovechando la popularidad de Java en ese momento. Sin embargo, difieren en su creador, sintaxis y propósito:
+* Java es un lenguaje de programación orientado a objetos, usado en aplicaciones empresariales, móviles y servidores.
+* JavaScript es un lenguaje interpretado y basado en scripts, esencial para el desarrollo web y la interacción en navegadores.
 
 ***
 

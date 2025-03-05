@@ -10,6 +10,8 @@ Antes de TypeScript, JavaScript carecía de un sistema de tipos robusto, lo que 
 
 A diferencia de otros lenguajes que compilan a JavaScript, TypeScript no busca reemplazarlo, sino extenderlo. Todo código JavaScript válido también es código TypeScript válido. Esto permite que los desarrolladores adopten TypeScript de manera progresiva sin necesidad de reescribir grandes partes de su código.
 
+Typescript no cuenta con ningún intérprete o máquina virtual que lo ejecute directamente. Primero hay que convertirlo a código javascript y, entonces, ya se puede ejecutar en un entorno de ejecución que disponga de un intérprete de javascript, normalmente el browser o node.js.
+
 ## Evolución y versiones destacadas
 Desde su lanzamiento, TypeScript ha tenido múltiples actualizaciones que han mejorado su rendimiento, compatibilidad y herramientas para los desarrolladores. 
 
@@ -177,4 +179,9 @@ Los 10 frameworks más populares que se pueden usar con TypeScript:
 10. Gatsby: Framework basado en React que permite crear sitios web estáticos y aplicaciones web con optimización de rendimiento, utilizando TypeScript para mejorar la seguridad y el mantenimiento del código.
 
 # CURIOSIDADES 
-Empresas/Instituciones que están detrás Licencias de uso Características destacables
+
+ 1. ¿Sabías que TypeScript se basa en el estándar ECMAScript, lo que le permite incorporar rápidamente las nuevas características de JavaScript? Esto significa que puedes disfrutar de las últimas funcionalidades de JavaScript mientras aprovechas las ventajas adicionales de TypeScript, como la tipificación estática y una mayor seguridad en el código. ¡Es una excelente manera de escribir código más mantenible y escalable!
+
+2. TypeScript se compila a JavaScript, lo que lo hace totalmente compatible con cualquier entorno que soporte JavaScript, desde navegadores web hasta servidores Node.js. Además, es un proyecto de código abierto con una comunidad activa de desarrolladores que continuamente contribuyen a su mejora y crecimiento, asegurando que siempre esté actualizado con las mejores prácticas y herramientas. ¡Así que es un lenguaje que está en constante evolución!
+
+3. En el futuro, TypeScript continuará evolucionando para hacer que el desarrollo de aplicaciones sea aún más eficiente. Con el aumento del uso de tecnologías como React, Angular y Node.js, TypeScript se está consolidando como el lenguaje de referencia para proyectos a gran escala. Se espera que continúe mejorando su soporte para tipos más complejos y su integración con nuevas características de JavaScript, como el soporte completo para "pattern matching" (coincidencia de patrones) y mejoras en la inferencia de tipos. ¡Así que el futuro de TypeScript promete seguir siendo brillante y revolucionar aún más el desarrollo web y de aplicaciones!

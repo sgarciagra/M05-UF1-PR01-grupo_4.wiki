@@ -16,6 +16,7 @@ Solo para coordinarnos de cara al ejercicio 2:
 ### Rol: Gerente de la escuela de surf
 1. Gestión de alumnos e instructores: Como gerente, quiero poder administrar la lista de alumnos e instructores, editando información y asignando clases si es necesario.
 2. Reportes y estadísticas: Como gerente, quiero poder ver reportes sobre el desempeño de la escuela, incluyendo número de reservas, pagos y nivel de satisfacción de los alumnos.
+3. Gestión de tarifas y planes: Como gerente, quiero poder configurar y actualizar los precios de las clases, alquiler de equipos y planes de entrenamiento para ajustar las tarifas según la demanda y la temporada.
 
 **2- REPARTICIÓN DE ROLES:**
 

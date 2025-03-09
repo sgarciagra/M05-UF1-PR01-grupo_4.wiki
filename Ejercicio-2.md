@@ -63,4 +63,16 @@ Participantes: Product Owner, Equipo de desarrollo y Scrum Master
 
 El objetivo de la reunion ha sido de para definir la prioridad y la dificultad de cada requerimiento.
 
-En la reunión se observó:
+En la reunión:
+
+En primer lugar, se procedió a la identificación y revisión de las User Stories.
+
+Las User Stories fueron clasificadas en función de su prioridad, asignándoles una puntuación del 1 al 5 (1 para las de menor dificultad y 5 para las de mayor complejidad), que depende del equipo y su experiencia.
+
+Se priorizaron las funcionalidades esenciales para la reserva de clases y el pago en línea, ya que son fundamentales para el funcionamiento de la aplicación.
+
+Asimismo, se analizaron posibles riesgos técnicos, tales como la integración con servicios de pago y la consulta de datos meteorológicos en tiempo real.
+
+Una vez concluido el proceso, se procedió a planificar una revisión del backlog al final de cada sprint, con el objetivo de evaluar el progreso y ajustar las prioridades en función de los comentarios proporcionados por el equipo.
+
+Se estipularon pautas de evaluación para cada User Story, con el fin de garantizar que los entregables cumplan con los requisitos funcionales.

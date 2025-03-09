@@ -1,3 +1,5 @@
+
+***
 Solo para coordinarnos de cara al ejercicio 2:
 
 # **Requerimientos:**
@@ -42,16 +44,16 @@ Entrenador: Martina
 
 # **Product Backlog:**
 
-**Historia**                               **Prioridad**        **Estimación**
+* **Historia**                               **Prioridad**        **Estimación**
 
-Registro de usuarios                         Alta
-Reserva de clases                            Alta
-Pago en línea                                Alta
-Mensajería con instructores                  Media
-Monitoreo del rendimiento                    Baja
-Control de inventario                        Baja
-Gestión de tarifas y planes                  Media
-Consulta del clima y estado del mar          Baja
-Gestión de disponibilidad                    Alta
-Confirmación y cancelación de reservas       Alta
+* Registro de usuarios                       Alta
+* Reserva de clases                            Alta
+* Pago en línea                                Alta
+* Mensajería con instructores                  Media
+* Monitoreo del rendimiento                    Baja
+* Control de inventario                        Baja
+* Gestión de tarifas y planes                  Media
+* Consulta del clima y estado del mar          Baja
+* Gestión de disponibilidad                    Alta
+* Confirmación y cancelación de reservas       Alta
 

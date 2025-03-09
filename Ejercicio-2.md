@@ -1,8 +1,17 @@
 Solo para coordinarnos de cara al ejercicio 2:
 
+# **Requerimientos:**
 
-**1 - REQUISITOS A REVISAR/MODIFICAR:**
+1. Poder crear un usuario en la aplicación.
+2. Poder hacer la reserva de clases o equipamiento de surf en la aplicación, igual que gestionar la reserva o cancelarlo.
+3. Pagar al hacer la reserva en la aplicación
+4. Los roles en la aplicación deben ser según alumno, entrenador y gerente de escuela de surf.
+5. Consultar el clima y estado de mar en tiempo real.
+6. Poder gestionar la disponibilidad de las clases y equipamiento de surf.
+7. Poder comunicar con los entrenadores si hay dudas sobre la clase o otros.
+8. Un sistema de feedback, donde los alumnos pueden dejar sus comentarios después una clase.
 
+# **User Stories**
 
 ### Rol: Alumno de la escuela de surf
 1. Reserva de clases: Como alumno, quiero poder reservar clases de surf con un instructor disponible para elegir el horario que mejor me convenga.
@@ -10,10 +19,12 @@ Solo para coordinarnos de cara al ejercicio 2:
 3. Consulta del clima y estado del mar: Como alumno, quiero poder ver el estado del mar y el clima en tiempo real para decidir si tomar mi clase o reprogramarla.
 4. Seguimiento de progreso: Como alumno, quiero que mi instructor registre mis avances y me deje comentarios después de cada clase para mejorar mis habilidades en el surf.
 5. Mensajería con instructores: Como alumno, quiero poder enviar mensajes a mi instructor antes y después de la clase para resolver dudas sobre mi entrenamiento.
+
 ### Rol: Instructor de surf
 1. Gestión de disponibilidad: Como instructor, quiero poder establecer mis horarios disponibles para recibir reservas sin conflictos.
 2. Confirmación y cancelación de reservas: Como instructor, quiero poder confirmar o cancelar reservas de alumnos para gestionar mejor mi agenda.
 3. Registro de progreso: Como instructor, quiero poder registrar el progreso de cada alumno y dejarles comentarios personalizados para ayudarlos a mejorar.
+
 ### Rol: Gerente de la escuela de surf
 1. Monitorear rendimiento: quiero tener acceso a un panel de control donde pueda supervisar el rendimiento del centro, estadísticas, nivel de satisfacción para tomar decisiones estratégicas.
 2. Control de inventario: me gustaría encargarme de la gestión del stock de material deportivo y recibir alertas cuando sea necesario reponer equipo, para asegurarme de que los alumnos cuenten con los recursos adecuados.

@@ -44,16 +44,23 @@ Entrenador: Martina
 
 # **Product Backlog:**
 
-* **Historia**                               **Prioridad**        **Estimación**
+* **Historia**                               **Prioridad**        **Estimación** (puntuación 1-5)
 
-* Registro de usuarios                       Alta
-* Reserva de clases                            Alta
-* Pago en línea                                Alta
-* Mensajería con instructores                  Media
-* Monitoreo del rendimiento                    Baja
-* Control de inventario                        Baja
-* Gestión de tarifas y planes                  Media
-* Consulta del clima y estado del mar          Baja
-* Gestión de disponibilidad                    Alta
-* Confirmación y cancelación de reservas       Alta
+* Registro de usuarios          -              Alta          -         3
+* Reserva de clases             -              Alta          -         5 
+* Pago en línea                 -              Alta          -         5
+* Mensajería con instructores   -              Media         -         2
+* Monitoreo del rendimiento     -              Baja          -         5
+* Control de inventario         -              Baja          -         3
+* Gestión de tarifas y planes   -              Media         -         4
+* Consulta del clima y estado del mar -        Baja          -         3
+* Gestión de disponibilidad           -        Alta          -         4 
+* Confirmación y cancelación de reservas -     Alta          -         3
 
+# **Acta Reunión**
+
+Participantes: Product Owner, Equipo de desarrollo y Scrum Master
+
+El objetivo de la reunion ha sido de para definir la prioridad y la dificultad de cada requerimiento.
+
+En la reunión se observó:

@@ -4,12 +4,12 @@ Solo para coordinarnos de cara al ejercicio 2:
 
 1. Poder crear un usuario en la aplicación.
 2. Poder hacer la reserva de clases o equipamiento de surf en la aplicación, igual que gestionar la reserva o cancelarlo.
-3. Pagar al hacer la reserva en la aplicación
+3. Pagar al hacer la reserva en la aplicación.
 4. Los roles en la aplicación deben ser según alumno, entrenador y gerente de escuela de surf.
 5. Consultar el clima y estado de mar en tiempo real.
 6. Poder gestionar la disponibilidad de las clases y equipamiento de surf.
 7. Poder comunicar con los entrenadores si hay dudas sobre la clase o otros.
-8. Un sistema de feedback, donde los alumnos pueden dejar sus comentarios después una clase.
+8. Un sistema de feedback.
 
 # **User Stories**
 

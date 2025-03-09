@@ -10,6 +10,7 @@ Solo para coordinarnos de cara al ejercicio 2:
 6. Poder gestionar la disponibilidad de las clases y equipamiento de surf.
 7. Poder comunicar con los entrenadores si hay dudas sobre la clase o otros.
 8. Un sistema de feedback.
+9. Un panel de control.
 
 # **User Stories**
 

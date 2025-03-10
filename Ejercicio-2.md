@@ -63,7 +63,7 @@ Participantes: Product Owner, Equipo de desarrollo y Scrum Master
 
 El objetivo de la reunion ha sido de para definir la prioridad y la dificultad de cada requerimiento.
 
-En la reunión:
+**En la reunión:**
 
 En primer lugar, se procedió a la identificación y revisión de las User Stories.
 

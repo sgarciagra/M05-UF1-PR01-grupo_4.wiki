@@ -44,7 +44,7 @@ Entrenador: Martina
 
 # **Product Backlog:**
 
-* **Historia**                               **Prioridad**        **Estimación** (puntuación 1-5)
+**Historia**                               **Prioridad**        **Estimación** (puntuación 1-5)
 
 * Registro de usuarios          -              Alta          -         3
 * Reserva de clases             -              Alta          -         5 
